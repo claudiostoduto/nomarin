@@ -1,0 +1,44 @@
+name: Condividi sui social
+
+on:
+  push:
+    branches: [main]
+    paths: ["_posts/**"]
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Percorso dell'articolo, per esempio _posts/2026-11-01-titolo.md"
+        required: true
+      prova:
+        description: "Solo prova: mostra i testi senza pubblicare"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  condividi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Un lavoro per servizio: "Re-run failed jobs" ripete solo quello fallito.
+    strategy:
+      fail-fast: false
+      matrix:
+        servizio: [telegram, x, instagram]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.3.0
+      - name: Condividi
+        env:
+          SERVIZIO: ${{ matrix.servizio }}
+          PRIMA: ${{ github.event.before }}
+          DOPO: ${{ github.sha }}
+          POST: ${{ inputs.post }}
+          PROVA: ${{ inputs.prova }}
+          TELEGRAM_CANALE: "@nomarinblog"
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 scripts/condividi_social.py
