@@ -2,7 +2,7 @@
 layout: post
 title: "Summer Kit Estate 2026"
 date: "2026-07-31 08:00:00 +0100"
-excerpt: "Ho preso in mano la situazione ricreando da zero il mio PAC."
+excerpt: "Ho scelto un summer kit leggero per questa estate, in maniera tale da non avere troppo peso e godermi le vacanze."
 categories: [Tecnologia]
 tags: [come creare un pac, PAC, PAC SWDA, PAC EIMI, miglior PAC]
 image: "https://res.cloudinary.com/dtnbbyjaq/image/upload/v1785485339/oved58kutief9ypnypc7.jpg"
