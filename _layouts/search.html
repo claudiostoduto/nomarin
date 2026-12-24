@@ -1,12 +1,12 @@
 ---
 layout: default
 ---
-<main id="main">
-  <header class="w ah"><h1>{{ page.title }}</h1>
+<main id="main" class="w">
+  <header class="ah"><h1>{{ page.title }}</h1>
     <form id="cerca" role="search"><input type="search" id="search" name="q" placeholder="Cerca negli articoli" aria-label="Cerca negli articoli" autocomplete="off" autofocus></form>
     <p id="conta" class="m" role="status"></p>
   </header>
-  <div class="w" id="results"></div>
+  <div id="results"></div>
 </main>
 <script src="{{ '/assets/js/lunr/lunr.min.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/lunr/lunr.stemmer.support.min.js' | relative_url }}"></script>

@@ -1,0 +1,7 @@
+{%- comment -%} Chilometri di una corsa di Strava, vuoto per gli altri articoli. Risultato: km {%- endcomment -%}
+{%- assign km = "" -%}
+{%- if include.p.tags contains "strava" -%}
+  {%- assign pezzi = include.p.content | split: "Distanza:</strong> " -%}
+  {%- if pezzi.size > 1 -%}{%- assign km = pezzi[1] | split: " km" | first | strip -%}{%- endif -%}
+  {%- if km.size > 6 -%}{%- assign km = "" -%}{%- endif -%}
+{%- endif -%}

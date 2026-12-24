@@ -1,80 +1,50 @@
 ---
 layout: default
 ---
-{% assign articoli = site.posts | where_exp: "p", "p.tags contains 'strava'" | map: "path" %}
-{% assign primo = nil %}
-{% for p in site.posts %}{% unless articoli contains p.path %}{% if p.image %}{% assign primo = p %}{% break %}{% endif %}{% endunless %}{% endfor %}
-<main id="main">
-  <div class="w">
-    <h1 class="word">{{ site.title }}<i>.</i></h1>
-    <div class="sub">
-      <p>Ciao, sono Mr. Claus. Scrivo di tecnologia che uso davvero, di come gestisco i miei soldi e delle mie corse a Torino.</p>
-      <a class="u" href="{{ '/chi-sono/' | relative_url }}">Chi sono</a>
-    </div>
-    {% if primo %}
-    <a class="hero" href="{{ primo.url | relative_url }}">
-      {% include miniatura.html p=primo loading="eager" w="1400" %}
-      <div class="tx">
-        <span class="k">{{ primo.categories | first }}</span>
-        <div>
-          <h2>{{ primo.title }}</h2>
-          <p>{{ primo.excerpt | strip_html | strip | truncatewords: 26, "…" }}</p>
-        </div>
-        <span class="m">{% include data.html d=primo.date %}, {% include durata.html p=primo %} di lettura</span>
-      </div>
-    </a>
-    {% endif %}
+{% assign tag_racconti = site.data.home.corse_in_elenco %}
+{% assign ultimo = nil %}{% assign corsa = nil %}
+{% for p in site.posts %}
+  {% if p.tags contains "strava" %}
+    {% if corsa == nil and p.content contains "Distanza:</strong>" %}{% assign corsa = p %}{% endif %}
+  {% elsif ultimo == nil %}{% assign ultimo = p %}{% endif %}
+  {% if corsa and ultimo %}{% break %}{% endif %}
+{% endfor %}
+<main id="main" class="w">
+  <div class="me">
+    <img src="{{ '/assets/images/avatar-mini.jpg' | relative_url }}" alt="Mr. Claus" width="72" height="72">
+    <h1><b>Ciao, sono Mr. Claus.</b> Scrivo di tecnologia che uso davvero, di come gestisco i miei soldi e delle mie corse a Torino. <a href="{{ '/chi-sono/' | relative_url }}">Chi sono</a></h1>
   </div>
 
-  {% assign gara = site.data.home.gara %}
-  {% assign via = "_posts/" | append: gara.post %}
-  {% assign corsa = site.posts | where: "path", via | first %}
-  {% if corsa %}
-  <a class="run" href="{{ corsa.url | relative_url }}">
-    <div class="w">
-      <div><h2>{{ corsa.title }}</h2><div class="big">{{ gara.numero }}</div><p>{{ gara.testo }}</p></div>
-      {% include colonne.html testo=corsa.content %}
-    </div>
-  </a>
-  {% endif %}
+  <div class="now">
+    {% if ultimo %}<a href="{{ ultimo.url | relative_url }}">{% include miniatura.html p=ultimo %}<div><span>Ultimo articolo</span>{{ ultimo.title | split: ":" | first | truncate: 48, "…" }}</div></a>{% endif %}
+    {% if corsa %}{% include km.html p=corsa %}<a href="{{ corsa.url | relative_url }}">{% include miniatura.html p=corsa %}<div><span>Ultima corsa</span>{{ km }} km, {% include data.html d=corsa.date breve=true %}</div></a>{% endif %}
+  </div>
 
-  <div class="w">
-    <section class="sec">
-      <div class="sh"><h2>Ultimi articoli</h2><a class="u" href="{{ '/posts/' | relative_url }}">Archivio</a></div>
-      {% assign n = 0 %}
-      {% for p in site.posts %}
-        {% if articoli contains p.path or p.path == primo.path %}{% continue %}{% endif %}
-        {% include riga.html p=p %}
-        {% assign n = n | plus: 1 %}{% if n == 5 %}{% break %}{% endif %}
-      {% endfor %}
-    </section>
+  <div class="fl" role="group" aria-label="Filtra per argomento" hidden>
+    <button type="button" aria-pressed="true" data-f="">Tutto</button>
+    {% for c in site.data.home.filtri %}<button type="button" aria-pressed="false" data-f="{{ c | escape }}">{{ c }}</button>{% endfor %}
+  </div>
 
-    {% for sezione in site.data.home.sezioni %}
-    <section class="sec">
-      <div class="sh"><h2>{{ sezione.titolo }}</h2><a class="u" href="{{ sezione.url | relative_url }}">{{ site.categories[sezione.titolo] | size }} articoli</a></div>
-      {% if sezione.foto %}<div class="g">{% endif %}
-      {% for nome in sezione.posts %}
-        {% assign via = "_posts/" | append: nome %}
-        {% assign p = site.posts | where: "path", via | first %}
-        {% if p %}
-          {% if sezione.foto %}
-          <a class="card" href="{{ p.url | relative_url }}">{% include miniatura.html p=p w="1000" %}<h3>{{ p.title }}</h3><span class="m">{% include data.html d=p.date %}</span></a>
-          {% else %}{% include riga.html p=p %}{% endif %}
-        {% endif %}
-      {% endfor %}
-      {% if sezione.foto %}</div>{% endif %}
-    </section>
+  <div id="elenco">
+    {% assign n = 0 %}{% assign anno = "" %}
+    {% for p in site.posts %}
+      {% if p.tags contains "strava" %}
+        {% assign mostra = false %}
+        {% for t in tag_racconti %}{% if p.tags contains t %}{% assign mostra = true %}{% endif %}{% endfor %}
+        {% unless mostra %}{% continue %}{% endunless %}
+      {% endif %}
+      {% assign a = p.date | date: "%Y" %}
+      {% if a != anno %}{% assign anno = a %}<h2 class="y">{{ anno }}</h2>{% endif %}
+      {% include riga.html p=p %}
+      {% assign n = n | plus: 1 %}{% if n == site.data.home.quanti %}{% break %}{% endif %}
     {% endfor %}
-
-    <section class="sec">
-      <div class="sh"><h2>Ultime corse</h2><a class="u" href="{{ '/categories/#running' | relative_url }}">Tutto il running</a></div>
-      {% assign n = 0 %}
-      {% for p in site.posts %}
-        {% unless articoli contains p.path %}{% continue %}{% endunless %}
-        {% if p.path == corsa.path %}{% continue %}{% endif %}
-        {% include riga.html p=p %}
-        {% assign n = n | plus: 1 %}{% if n == 4 %}{% break %}{% endif %}
-      {% endfor %}
-    </section>
   </div>
+  <p class="x"><a href="{{ '/posts/' | relative_url }}">Tutti i {{ site.posts.size }} articoli</a> <a href="{{ '/categories/#running' | relative_url }}">Tutte le corse</a></p>
+
+  <h2 class="y">Le guide da tenere a portata di mano</h2>
+  {% for nome in site.data.home.guide %}
+    {% assign via = "_posts/" | append: nome %}
+    {% assign p = site.posts | where: "path", via | first %}
+    {% if p %}{% include riga.html p=p anno=true %}{% endif %}
+  {% endfor %}
 </main>

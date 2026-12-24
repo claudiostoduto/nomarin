@@ -1,25 +1,16 @@
-# Fascia rossa in home: il grafico viene letto dai "Km" scritti nell'articolo
-gara:
-  post: 2026-11-08-cedas-we-run-26-panza-edition.md
-  numero: "58:52"
-  testo: "Nuovo record personale sui 10 km. Ogni colonna è un chilometro: più è alta, più andavo forte."
+# Argomenti tra cui filtrare e numero di articoli mostrati in home
+filtri: [Tecnologia, Finanza, Running, Crescita personale]
+quanti: 40
 
-# Articoli in evidenza: cambia o riordina i nomi dei file in _posts
-# foto: true mostra le copertine e vuole cinque articoli, il primo è il più grande
-sezioni:
-  - titolo: Tecnologia
-    url: /categories/#tecnologia
-    foto: true
-    posts:
-      - 2026-03-05-iPad-vs-MacBook-neo.md
-      - 2021-10-16-come-configurare-la-pec-aruba-su.md
-      - 2024-09-12-come-configurare-il-dominio-email-personalizzato-icloud.md
-      - 2021-12-07-postepay-apple-pay.md
-      - 2024-11-25-iduopad-il-mio-ipad-perfetto.md
-  - titolo: Finanza
-    url: /categories/#finanza
-    posts:
-      - 2024-08-07-dichirazione-revolut-730-guida.md
-      - 2024-09-27-buono-fruttifero-postale-minore-conviene.md
-      - 2024-08-15-etf-swda-ishares.md
-      - 2024-06-27-come-iniziare-ad-investire-nel-2024.md
+# Delle corse di Strava, in home compaiono solo quelle con uno di questi tag. Le altre restano in archivio.
+corse_in_elenco: [gara 10km, Deejay Ten, recap mensile]
+
+# Guide in fondo alla home: nomi dei file in _posts
+guide:
+  - 2021-10-16-come-configurare-la-pec-aruba-su.md
+  - 2024-09-12-come-configurare-il-dominio-email-personalizzato-icloud.md
+  - 2021-12-07-postepay-apple-pay.md
+  - 2024-08-07-dichirazione-revolut-730-guida.md
+  - 2024-09-27-buono-fruttifero-postale-minore-conviene.md
+  - 2024-08-15-etf-swda-ishares.md
+  - 2024-06-27-come-iniziare-ad-investire-nel-2024.md

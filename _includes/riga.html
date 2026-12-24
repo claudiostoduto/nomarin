@@ -1,6 +1,9 @@
-<a class="riga h-entry{% if include.foto %} foto{% endif %}" href="{{ include.p.url | relative_url }}">
-  <span class="m">{% include data.html d=include.p.date %}</span>
+{%- assign mesi = "gen,feb,mar,apr,mag,giu,lug,ago,set,ott,nov,dic" | split: "," -%}
+{%- assign mi = include.p.date | date: "%-m" | minus: 1 -%}
+{%- include km.html p=include.p -%}
+<a class="p h-entry" href="{{ include.p.url | relative_url }}" data-c="{{ include.p.categories | first | escape }}">
+  {% include miniatura.html p=include.p %}
   <h3 class="p-name">{{ include.p.title | markdownify | strip_html | strip }}</h3>
-  <span class="m">{% include durata.html p=include.p %}</span>
-  {% if include.foto %}{% include miniatura.html p=include.p %}{% endif %}
+  {% if km != "" %}<span>{{ km }} km</span>{% endif %}
+  <time class="d dt-published" datetime="{{ include.p.date | date_to_xmlschema }}">{{ include.p.date | date: "%-d" }} {{ mesi[mi] }}{% if include.anno %} {{ include.p.date | date: "%Y" }}{% endif %}</time>
 </a>

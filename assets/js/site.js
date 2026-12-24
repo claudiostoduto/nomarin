@@ -1,4 +1,26 @@
 (function () {
+  // Filtri della home
+  var filtri = document.querySelector('.fl'), elenco = document.getElementById('elenco');
+  if (filtri && elenco) {
+    filtri.hidden = false;
+    filtri.addEventListener('click', function (e) {
+      var scelto = e.target.closest('button');
+      if (!scelto) return;
+      filtri.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === scelto); });
+      var titolo = null, visibili = 0;
+      Array.prototype.forEach.call(elenco.children, function (el) {
+        if (el.classList.contains('y')) {
+          if (titolo) titolo.hidden = !visibili;
+          titolo = el; visibili = 0;
+        } else {
+          el.hidden = !!scelto.dataset.f && el.dataset.c !== scelto.dataset.f;
+          if (!el.hidden) visibili++;
+        }
+      });
+      if (titolo) titolo.hidden = !visibili;
+    });
+  }
+
   // Indice degli articoli con almeno tre titoli
   var titoli = document.querySelectorAll('.e-content h2[id]');
   var indice = document.querySelector('.toc');
@@ -12,7 +34,7 @@
     indice.hidden = false;
   }
 
-  // Le foto riempiono la fascia; loghi e schermate PNG, copertine dei libri e immagini piccole restano interi
+  // Le foto riempiono il riquadro; loghi e schermate PNG, copertine dei libri e immagini piccole restano interi
   document.querySelectorAll('[data-cov] img').forEach(function (img) {
     function adatta() {
       var foto = !/\.png($|\?)/i.test(img.src);

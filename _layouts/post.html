@@ -3,59 +3,51 @@ layout: default
 ---
 {% assign cat = page.categories | first %}
 {% assign img = page.image.path | default: page.image %}
-{% assign corsa = false %}{% if page.tags contains "strava" %}{% assign corsa = true %}{% endif %}
-<main id="main">
+<main id="main" class="w">
   <article class="h-entry">
-    <header class="w ah">
-      <a class="k p-category" href="{{ cat | slugify | prepend: '/categories/#' | relative_url }}">{{ cat }}</a>
-      <h1 class="p-name{% if page.title.size > 60 %} lungo{% endif %}">{{ page.title | markdownify | strip_html | strip }}</h1>
-      {% if page.description or page.excerpt %}
-        {% assign sommario = page.excerpt | strip_html | strip %}
-        {% assign inizio = content | strip_html | strip | slice: 0, 60 %}
-        {% assign capo = sommario | slice: 0, 60 %}
-        {% unless capo == inizio %}<p class="p-summary">{{ sommario }}</p>{% endunless %}
-      {% endif %}
+    <header class="ah">
+      <h1 class="p-name">{{ page.title | markdownify | strip_html | strip }}</h1>
+      {% assign sommario = page.excerpt | strip_html | strip %}
+      {% assign inizio = content | strip_html | strip | slice: 0, 60 %}
+      {% assign capo = sommario | slice: 0, 60 %}
+      {% unless capo == inizio or sommario == "" %}<p class="p-summary">{{ sommario }}</p>{% endunless %}
+      {% assign minuti = content | strip_html | number_of_words | divided_by: 200.0 | round | at_least: 1 %}
+      <div class="by">
+        <img src="{{ '/assets/images/avatar-mini.jpg' | relative_url }}" alt="" width="32" height="32">
+        <span><span class="p-author">Mr. Claus</span>, {% include data.html d=page.date %}, {{ minuti }} min, <a class="p-category" href="{{ cat | slugify | prepend: '/categories/#' | relative_url }}">{{ cat }}</a>{% if page.last_modified_at %}<br>Aggiornato il {% include data.html d=page.last_modified_at %}{% endif %}</span>
+      </div>
     </header>
 
-    {% if corsa %}{% capture grafico %}{% include colonne.html testo=content %}{% endcapture %}{% endif %}
-    {% if corsa and grafico contains "bars" %}
-      {% assign km = content | split: "Distanza:</strong> " | slice: 1, 1 | first | split: " km" | first | strip %}
-      {% assign tempo = content | split: "Tempo in movimento:</strong> " | slice: 1, 1 | first | split: "<" | first | strip %}
-      {% assign passo = content | split: "Passo medio:</strong> " | slice: 1, 1 | first | split: "<" | first | strip %}
-      <div class="run"><div class="w">
-        <div><h2>Chilometri</h2><div class="big">{{ km }}</div><p>{% if tempo %}In {{ tempo }}, {% endif %}{{ passo }} di media. Ogni colonna è un chilometro: più è alta, più andavo forte.</p></div>
-        {{ grafico }}
-      </div></div>
-    {% elsif img %}
-      <div class="cov"{% if cat != "Libri" %} data-cov{% endif %}>{% assign grande = img | replace: "/image/upload/v", "/image/upload/c_limit,f_auto,q_auto,w_1800/v" %}{% assign testo = grande %}{% include heic.html %}{% assign grande = testo %}<img class="u-photo" src="{% if grande contains '://' %}{{ grande | escape }}{% else %}{{ grande | relative_url | escape }}{% endif %}" alt=""></div>
+    {% if img %}
+      {% assign testo = img | replace: "/image/upload/v", "/image/upload/c_limit,f_auto,q_auto,w_1400/v" %}{% include heic.html %}
+      <div class="cov"{% if cat != "Libri" %} data-cov{% endif %}><img class="u-photo" src="{% if testo contains '://' %}{{ testo | escape }}{% else %}{{ testo | relative_url | escape }}{% endif %}" alt=""></div>
     {% endif %}
 
-    <div class="w ar">
-      <aside class="side"><nav class="toc" aria-label="Indice" hidden><strong>In questo articolo</strong></nav></aside>
-      <div class="corpo">
-        {% assign testo = content | replace: '<img ', '<img loading="lazy" ' | replace: 'href="https://amzn.to', 'rel="sponsored nofollow noopener" href="https://amzn.to' | replace: '<table>', '<div class="scroll"><table>' | replace: '</table>', '</table></div>' %}
-        {% if img and grafico == nil or img and corsa == false %}
-          {% assign attr = img | escape | prepend: 'src="' | append: '"' %}
-          {% assign doppia = attr | prepend: 'class="doppia" ' %}
-          {% assign testo = testo | replace_first: attr, doppia %}
-        {% endif %}
-        {% include heic.html %}
-        {% assign testo = testo | replace: "/image/upload/v", "/image/upload/c_limit,f_auto,q_auto,w_1600/v" %}
-        <div class="e e-content">
-          {{ testo }}
-        </div>
-        {% if content contains "amzn.to" %}<p class="nota">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</p>{% endif %}
-        {% if page.tags.size > 0 %}
-          <p class="tags">{% assign tags = page.tags | uniq %}{% for tag in tags %}<a href="{{ tag | slugify | prepend: '/tags/#' | relative_url }}" rel="tag">{{ tag }}</a>{% endfor %}</p>
-        {% endif %}
-        {% if page.share %}{% include condividi.html %}{% endif %}
-      </div>
-      <aside class="side r"><div>
-        <strong>{% include data.html d=page.date %}</strong>
-        {% if page.last_modified_at %}<span class="m">Aggiornato il {% include data.html d=page.last_modified_at %}</span><br>{% endif %}
-        <span class="m">{% unless corsa %}{% include durata.html p=page %} di lettura{% endunless %}</span>
-      </div></aside>
+    {% if page.tags contains "strava" %}
+      {% capture grafico %}{% include colonne.html testo=content %}{% endcapture %}
+      {% if grafico contains "bars" %}
+        <figure class="passi">{{ grafico }}<figcaption>Il passo di ogni chilometro: più la colonna è alta, più andavo forte.</figcaption></figure>
+      {% endif %}
+    {% endif %}
+
+    <nav class="toc" aria-label="Indice" hidden><strong>In questo articolo</strong></nav>
+
+    {% assign testo = content | replace: '<img ', '<img loading="lazy" ' | replace: 'href="https://amzn.to', 'rel="sponsored nofollow noopener" href="https://amzn.to' | replace: '<table>', '<div class="scroll"><table>' | replace: '</table>', '</table></div>' %}
+    {% if img %}
+      {% assign attr = img | escape | prepend: 'src="' | append: '"' %}
+      {% assign doppia = attr | prepend: 'class="doppia" ' %}
+      {% assign testo = testo | replace_first: attr, doppia %}
+    {% endif %}
+    {% include heic.html %}
+    {% assign testo = testo | replace: "/image/upload/v", "/image/upload/c_limit,f_auto,q_auto,w_1600/v" %}
+    <div class="e e-content">
+      {{ testo }}
     </div>
+    {% if content contains "amzn.to" %}<p class="nota">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</p>{% endif %}
+    {% if page.tags.size > 0 %}
+      <p class="tags">{% assign tags = page.tags | uniq %}{% for tag in tags %}<a href="{{ tag | slugify | prepend: '/tags/#' | relative_url }}" rel="tag">{{ tag }}</a>{% endfor %}</p>
+    {% endif %}
+    {% if page.share %}{% include condividi.html %}{% endif %}
   </article>
 
   {% include leggi-anche.html %}

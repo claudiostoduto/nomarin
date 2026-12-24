@@ -9,15 +9,13 @@ layout: default
   {% assign righe = righe | append: riga | append: "¬" %}
 {% endfor %}
 {% assign righe = righe | split: "¬" | sort | reverse %}
-<main id="main">
-  <header class="w ah"><h1>{{ page.title }}</h1>
+<main id="main" class="w">
+  <header class="ah"><h1>{{ page.title }}</h1>
     <nav class="ind" aria-label="{{ page.title }}">{% for r in righe %}{% assign nome = r | split: "¦" | last %}<a href="#{{ nome | slugify }}">{{ nome }} <small>{{ site.tags[nome] | uniq | size }}</small></a>{% endfor %}</nav>
   </header>
-  <div class="w">
   {% for r in righe %}{% assign nome = r | split: "¦" | last %}
-    <section id="{{ nome | slugify }}" class="sec"><div class="sh"><h2>{{ nome }}</h2></div>
-      {% assign elenco = site.tags[nome] | uniq %}{% for p in elenco %}{% include riga.html p=p %}{% endfor %}
+    <section id="{{ nome | slugify }}"><h2 class="y">{{ nome }}</h2>
+      {% assign elenco = site.tags[nome] | uniq %}{% for p in elenco %}{% include riga.html p=p anno=true %}{% endfor %}
     </section>
   {% endfor %}
-  </div>
 </main>

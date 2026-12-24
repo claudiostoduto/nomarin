@@ -1,4 +1,4 @@
-{%- comment -%} Data in italiano: {% include data.html d=post.date %} {%- endcomment -%}
-{%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
-{%- assign mi = include.d | date: "%-m" | minus: 1 -%}
-<time class="dt-published" datetime="{{ include.d | date_to_xmlschema }}">{{ include.d | date: "%-d" }} {{ mesi[mi] }} {{ include.d | date: "%Y" }}</time>
+{%- comment -%} Data in italiano: {% raw %}{% include data.html d=post.date %}{% endraw %}, con breve=true senza anno {%- endcomment -%}
+{%- assign mesi_lunghi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
+{%- assign ml = include.d | date: "%-m" | minus: 1 -%}
+<time class="dt-published" datetime="{{ include.d | date_to_xmlschema }}">{{ include.d | date: "%-d" }} {{ mesi_lunghi[ml] }}{% unless include.breve %} {{ include.d | date: "%Y" }}{% endunless %}</time>

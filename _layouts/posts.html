@@ -2,15 +2,13 @@
 layout: default
 ---
 {% assign anni = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
-<main id="main">
-  <header class="w ah"><h1>{{ page.title }}</h1><p>{{ site.posts.size }} articoli, dal {{ anni.last.name }} a oggi.</p>
+<main id="main" class="w">
+  <header class="ah"><h1>{{ page.title }}</h1><p>{{ site.posts.size }} articoli, dal {{ anni.last.name }} a oggi.</p>
     <nav class="ind" aria-label="Anni">{% for a in anni %}<a href="#{{ a.name }}">{{ a.name }} <small>{{ a.items.size }}</small></a>{% endfor %}</nav>
   </header>
-  <div class="w">
   {% for a in anni %}
-    <section id="{{ a.name }}" class="sec"><div class="sh"><h2>{{ a.name }}</h2></div>
-      {% for p in a.items %}{% include riga.html p=p foto=true %}{% endfor %}
+    <section id="{{ a.name }}"><h2 class="y">{{ a.name }}</h2>
+      {% for p in a.items %}{% include riga.html p=p %}{% endfor %}
     </section>
   {% endfor %}
-  </div>
 </main>

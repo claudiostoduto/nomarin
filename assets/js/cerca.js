@@ -35,7 +35,7 @@
     });
     conta.textContent = trovati.length === 1 ? '1 risultato' : trovati.length + ' risultati';
     trovati.slice(0, 40).forEach(function (r) {
-      var d = store[r.ref], a = el('a', 'riga'), tx = el('div');
+      var d = store[r.ref], a = el('a', 'p'), tx = el('div');
       a.href = d.url;
       tx.appendChild(el('h3', '', d.title));
       tx.appendChild(el('p', 'm', d.excerpt.trim().split(/\s+/).slice(0, 24).join(' ') + '…'));
