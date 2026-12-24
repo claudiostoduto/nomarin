@@ -219,6 +219,8 @@ def verso_sito(md, scarica):
         url = scarica(url) if da_scaricare(url) else url.removeprefix(SITO)
         return f"![{didascalia.strip()}]({url})"
 
+    # Le immagini senza didascalia arrivano come tag che si chiude da solo.
+    md = re.sub(r'<image source="([^"]*)"[^>]*/>', lambda m: immagine(html.unescape(m[1]), ""), md)
     md = re.sub(r'<image source="([^"]*)"[^>]*>(.*?)</image>',
                 lambda m: immagine(html.unescape(m[1]), m[2]), md, flags=re.S)
     md = re.sub(r"!\[((?:\\.|[^\]])*)\]\(([^)\s]+)\)", lambda m: immagine(m[2], m[1]), md)
