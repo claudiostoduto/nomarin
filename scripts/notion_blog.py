@@ -278,16 +278,18 @@ def confrontabile(md):
     md = re.sub(r"\[((?:<b>|<i>|\*)*)([^\]\s<*]+)((?:</b>|</i>|\*)*)\]\(https?://\2/?\)", r"\1\2\3", md)
     md = re.sub(r"\]\(([^)\s]+)[^)]*\)", lambda m: proteggi(html.unescape(m[1])), md)
     md = re.sub(r"^(\s*)[*+-]\s+", lambda m: m[1] + proteggi("- "), md, flags=re.M)
-    md = html.unescape(md)
+    md = re.sub(r"(?<!\w)_|_(?!\w)", "*", html.unescape(md))
     grassetto = corsivo = False
     fuori = []
-    for t in re.findall(r"\x01\d+\x02|\*\*|\*|(?<!\w)_|_(?!\w)|</?[bi]>|\s+|.", md, re.S):
+    for t in re.findall(r"\x01\d+\x02|\*\*|\*|</?[bi]>|\s+|.", md, re.S):
         if t in ("**", "<b>", "</b>"):
             grassetto = not grassetto
-        elif t in ("*", "_", "<i>", "</i>"):
+        elif t in ("*", "<i>", "</i>"):
             corsivo = not corsivo
         elif t[0] == "\x01":
             valore = protetti[int(t[1:-1])]
+            if valore in "[]>":
+                continue
             if len(valore) == 1:
                 fuori.append((valore, grassetto, corsivo))
             else:
