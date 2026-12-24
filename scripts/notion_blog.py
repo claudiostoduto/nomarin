@@ -115,8 +115,8 @@ def verso_notion(corpo):
     corpo = re.sub(r"<figure\b.*?</figure>", immagine, corpo, flags=re.S)
     corpo = re.sub(r"<iframe\b.*?</iframe>",
                    lambda m: f"\n\n<embed source=\"{attributo(m[0], 'src')}\" />\n\n", corpo, flags=re.S)
-    corpo = re.sub(r"^!\[([^\]]*)\]\(([^)\s]+)\)",
-                   lambda m: f"\n\n![{m[1]}]({assoluto(m[2])})\n\n", corpo, flags=re.M)
+    corpo = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)",
+                   lambda m: f"\n\n![{m[1]}]({assoluto(m[2])})\n\n", corpo)
     corpo = re.sub(r"<(https?://[^>\s]+)>", r"[\1](\1)", corpo)
     corpo = re.sub(r"\]\((/[^)]*)\)", lambda m: f"]({SITO}{m[1]})", corpo)
 
