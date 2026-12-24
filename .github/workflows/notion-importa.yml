@@ -1,16 +1,19 @@
-name: Importa in Notion (una volta)
+name: Prova permessi (non pubblica nulla)
 on:
   push:
     branches: [notion-importa]
 permissions:
-  contents: read
+  contents: write
+  pages: write
+  actions: write
 jobs:
-  importa:
+  prova:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
     env:
-      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install --quiet pyyaml==6.0.2
-      - run: python3 scripts/verifica_notion.py
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.3.0 pillow-heif==1.1.0 && python3 -c "import pillow_heif"
+      - run: git push origin HEAD:refs/heads/notion-prova-push && git push origin --delete notion-prova-push
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - run: gh workflow run condividi-social.yml -R "$GITHUB_REPOSITORY" -f post=_posts/2026-11-05-corsa-mattutina.md -f prova=true
