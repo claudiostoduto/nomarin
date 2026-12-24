@@ -1,0 +1,45 @@
+name: Verifica Buffer (senza pubblicare)
+on:
+  push:
+    branches: [verifica-telegram]
+permissions:
+  contents: read
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.3.0
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PYTHONPATH: scripts
+        run: |
+          python3 - <<'P'
+          import os
+          import condividi_social as c
+          def prova(nome, f):
+              try:
+                  print("ESITO", nome, f())
+              except Exception as e:
+                  print("ESITO", nome, "ERRORE", e)
+          print("ESITO chiave presente:", bool(os.environ["BUFFER_API_KEY"]))
+          if os.environ["BUFFER_API_KEY"]:
+              for campi in ("service name type", "service isDisconnected", "service isLocked"):
+                  prova(campi, lambda: [x for o in c.buffer("{ account { organizations { id } } }")["account"]["organizations"]
+                      for x in c.buffer("query($o: OrganizationId!) { channels(input: {organizationId: $o}) { %s } }" % campi, {"o": o["id"]})["channels"]])
+              for s in ("twitter", "instagram"):
+                  prova(f"canale {s} trovato:", lambda: bool(c.canale_buffer(s)))
+              p = c.leggi("_posts/2026-11-08-cedas-we-run-26-panza-edition.md")
+              dest = {}
+              def carica():
+                  org = c.buffer("{ account { organizations { id } } }")["account"]["organizations"][0]["id"]
+                  dest["org"] = org
+                  return bool(c.carica_buffer(org, c.immagine_instagram(p["immagine"])))
+              prova("copertina caricata (non pubblicata):", carica)
+              # Canale inesistente: controlla il formato della richiesta senza poter pubblicare.
+              prova("formato richiesta (atteso: canale non trovato):",
+                    lambda: c.pubblica_buffer(p, (dest["org"], "0" * 24), c.testo_x(p)))
+              prova("formato richiesta Instagram (atteso: canale non trovato):",
+                    lambda: c.pubblica_buffer(p, (dest["org"], "0" * 24), c.testo_instagram(p), True))
+          P
