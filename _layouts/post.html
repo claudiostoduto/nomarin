@@ -27,7 +27,7 @@ layout: default
         {{ grafico }}
       </div></div>
     {% elsif img %}
-      <div class="cov"{% if cat != "Libri" %} data-cov{% endif %}>{% assign grande = img | replace: "/image/upload/v", "/image/upload/c_limit,f_auto,q_auto,w_1800/v" %}<img class="u-photo" src="{% if img contains '://' %}{{ grande | escape }}{% else %}{{ img | relative_url | escape }}{% endif %}" alt=""></div>
+      <div class="cov"{% if cat != "Libri" %} data-cov{% endif %}>{% assign grande = img | replace: "/image/upload/v", "/image/upload/c_limit,f_auto,q_auto,w_1800/v" %}{% assign testo = grande %}{% include heic.html %}{% assign grande = testo %}<img class="u-photo" src="{% if grande contains '://' %}{{ grande | escape }}{% else %}{{ grande | relative_url | escape }}{% endif %}" alt=""></div>
     {% endif %}
 
     <div class="w ar">
@@ -39,6 +39,7 @@ layout: default
           {% assign doppia = attr | prepend: 'class="doppia" ' %}
           {% assign testo = testo | replace_first: attr, doppia %}
         {% endif %}
+        {% include heic.html %}
         {% assign testo = testo | replace: "/image/upload/v", "/image/upload/c_limit,f_auto,q_auto,w_1600/v" %}
         <div class="e e-content">
           {{ testo }}

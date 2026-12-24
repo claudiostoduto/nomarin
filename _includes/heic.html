@@ -1,0 +1,8 @@
+{%- comment -%} Sostituisce le foto HEIC con la copia JPEG elencata in _data/heic.yml. Parametro e risultato: testo {%- endcomment -%}
+{%- if testo contains ".heic" -%}
+  {%- for id in site.data.heic -%}
+    {%- assign da = "https://substack-post-media.s3.amazonaws.com/public/images/" | append: id | append: ".heic" -%}
+    {%- assign copia = "/assets/images/heic/" | append: id | append: ".jpg" | relative_url -%}
+    {%- assign testo = testo | replace: da, copia -%}
+  {%- endfor -%}
+{%- endif -%}
