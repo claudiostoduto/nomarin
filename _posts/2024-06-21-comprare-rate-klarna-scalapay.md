@@ -25,10 +25,10 @@ Ok ma quindi quando dobbiamo fare le rate per acquistare un prodotto? Per me, e 
 
 Non vedo altri motivi. Anzi mi soffermo sul discorso numero 2 legato **all'automobile** su cui avrei da aggiungere il discorso dei noleggi. Lo ho valutato per alcuni mesi e ancora voglio avere chiari alcuni parametri. Chiaramente non avessi il mutuo forse ci potrei pensare come unico grande sfizio, ma ora come ora un'auto io la vorrei ammortizzare fra i 6/8 anni per cui quelle formule NLT andrebbero a farmi perdere solo denaro nel mio caso. Mi riconviene sempre portare ad esaurimento il valore dell'auto e ripartire con un nuovo acquisto. Anche perché ad un certo punto vorrei anche esaurire di pagare queste benedette rate, no?
 
-*Questa newsletter è stata scritta con il mio **Galaxy Tab S9 FE**[.](https://amzn.to/43NgqRQ)*
+*Questo articolo è stato scritto con il mio **Galaxy Tab S9 FE**[.](https://amzn.to/43NgqRQ)*
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 >

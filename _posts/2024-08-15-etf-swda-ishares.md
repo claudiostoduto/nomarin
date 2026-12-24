@@ -17,7 +17,7 @@ Cosa scegliere quindi? Personalmente, che poi è una scelta molto diffusa sul me
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/fb7012b1-d522-47e9-a733-671f470279f4_1000x1600.jpeg)Questa è la sua composizione che, se tracciata tramite *justETF*, vi mostra anche la sua esposizione verso il mondo USA. Parliamo del **69,14%**. Chiaramente dovete qui valutare voi se fa al caso vostro oppure no. Troppa esposizione oltre oceano? Chiaramente le grandi aziende tech, che trainano questo genere di ETF, hanno sede negli Stati Uniti. Il mercato europeo, al momento, è scarno da questo punto di vista.
 
-[Iscriviti ora](/newsletter/)
+
 
 Ok ma parliamo della ciccia, quanto mi costa questo ETF? Come riportato dal **KID**, che dovete sempre leggere ed analizzare nel dettaglio, siamo davanti ad un TER dello 0,20%. C’è qualcuno che fa anche meglio da questo punto di vista abbassando questa percentuale, ma alla fine dei conti stiamo parlando di uno dei più grossi fondi venduti sul mercato non solo europeo ma globale. Accumulazione o distr… non nominiamo quella parola invano! Ovviamente ad accumulazione per ottimizzare la tassazione e pagarla solamente sulle eventuali plusvalenze quando andremo a ritirare il nostro denaro. 
 
@@ -31,12 +31,12 @@ Perché investire in questo ETF? Per:
 
 *DISCLAIMER MOLTO IMPORTANTE: NON SONO UN CONSULENTE FINANZIARIO, NON SONO CONSIGLI FINANZIARI SU COME INVESTIRE, SONO CONSIDERAZIONI PERSONALI. INVESTITE IL VOSTRO DENARO SEMPRE E SOLO CONSAPEVOLI DI CIò CHE STATE FACENDO.*
 
-*Questa newsletter è stata interamente scritta dal mio [Galaxy Tab S9 FE.](https://amzn.to/4dH2XyK)*
+*Questo articolo è stato interamente scritto dal mio [Galaxy Tab S9 FE.](https://amzn.to/4dH2XyK)*
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
 > 
 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 >

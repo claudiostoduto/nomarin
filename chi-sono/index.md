@@ -15,4 +15,4 @@ Qui scrivo di tre cose:
 
 Dopo un periodo su Substack sono tornato ad [avere uno spazio mio](/crescita-personale/ciao-substack/).
 
-Se vuoi leggere i nuovi articoli, [iscriviti alla newsletter](/newsletter/). Per scrivermi: [hello@mrclaus.xyz](mailto:hello@mrclaus.xyz).
+Per scrivermi: [hello@mrclaus.xyz](mailto:hello@mrclaus.xyz).

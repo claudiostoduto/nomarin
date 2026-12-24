@@ -21,10 +21,10 @@ Perché comprare un Kindle? Perché arriva l’estate, il momento in cui tendenz
 
 Un bel prodotto, semplice e pratico. 
 
-Questa newsletter è stata scritta con il mio [Galaxy Tab S9 FE.](https://amzn.to/3xabsCJ)
+Questo articolo è stato scritto con il mio [Galaxy Tab S9 FE.](https://amzn.to/3xabsCJ)
 
 > Iscrivetevi al [canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.
 > 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 >

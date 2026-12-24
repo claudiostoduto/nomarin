@@ -45,7 +45,7 @@ In sintesi, l’effetto gennaio è un’interessante dinamica dei mercati finanz
 > 
 > 
 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 > 
 

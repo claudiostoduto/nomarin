@@ -49,10 +49,10 @@ Costruita questa semplice differenza a quel punto devo scegliere il mio metodo d
 
 **Quindi alla fine di tutti questi discorsi, il primo passo per iniziare ad investire è prima di tutto conoscere i propri soldi, sapere quanti ne riesco a mettere da parte e sapere quanti ne posso accumulare. Che siano 5/10/200/1000 euro al mese non importa. Un passo alla volta si fa tutto, ma questa è la prima nostra mossa da fare.**
 
-*Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
+*Questo articolo è stato interamente scritto dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 >

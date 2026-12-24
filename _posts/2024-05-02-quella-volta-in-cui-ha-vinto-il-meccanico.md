@@ -19,6 +19,6 @@ Ok la morale da tutta questa storia? Amazon ci ha abituato fin troppo bene ultim
 
 **Ogni tanto sporcarsi le mani è ancora bello e forse come tipologia di insegnamento**, specie nell'ottica di diventare, non è poi così male.
 
-*Questa newsletter non è stata interamente scritta dal mio [iPad Air M1.](https://amzn.to/43NgqRQ)*
+*Questo articolo non è stato interamente scritto dal mio [iPad Air M1.](https://amzn.to/43NgqRQ)*
 
 *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***

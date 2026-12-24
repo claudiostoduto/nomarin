@@ -63,12 +63,12 @@ Questi sono solo esempi. Ogni situazione è diversa e va adattata alla propria r
 
 * Step 1: [risparmiare](/finanza/come-iniziare-ad-investire-nel-2024/).
 
-*Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
+*Questo articolo è stato interamente scritto dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
 > 
 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 >

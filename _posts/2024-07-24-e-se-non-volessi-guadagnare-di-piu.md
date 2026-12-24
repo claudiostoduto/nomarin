@@ -13,7 +13,7 @@ Non facciamo discorsi classisti, economici o ancora peggio sindacali, ma è inne
 
 ---
 
-[Iscriviti ora](/newsletter/)
+
 
 ---
 
@@ -27,10 +27,10 @@ Ho preso i miei costi fissi, il mio stipendio ed ho iniziato a lavorare su di es
 
 Non vuole essere una lezione, credetemi, ma una riflessione che spero possiate fare anche voi. Anche perché lamentarsi, dopo un po’, porta solo conseguenze negative, come in tutte le cose.
 
-*Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
+*Questo articolo è stato interamente scritto dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 >

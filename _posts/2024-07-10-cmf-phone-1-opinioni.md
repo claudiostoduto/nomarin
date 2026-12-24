@@ -31,7 +31,7 @@ Chiaramente non posso non dire che il primo impatto è positivo, specie se penso
 
 Vediamo come si comporterà nei prossimi giorni e che cosa ne verrà fuori. Sono molto fiducioso lato autonomia, ma vediamo.
 
-Questa newsletter è stata interamente scritta dal mio CMF PHONE 1.
+Questo articolo è stato interamente scritto dal mio CMF PHONE 1.
 
 > *Iscrivetevi al [canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.*
 > 

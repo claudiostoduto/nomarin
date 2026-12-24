@@ -21,13 +21,13 @@ Considerazioni a parte, la combo iPhone 15 Pro Max e MacBook Air M1 è veramente
 
 Claudio quindi non comprerai più un iPad? Non penso proprio. Però probabilmente lo comprerò con una consapevolezza ancora una volta diversa. Una cosa che mi manca e che apprezzo molto è il leggere un articolo da un display grande e comodo come quello di un 10”. L’iPad è perfetto in questo.
 
-*Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
+*Questo articolo è stato interamente scritto dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
 > 
 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 > 
 

@@ -21,7 +21,7 @@ Addio alle chiamate false. Addio all’Homepod che squillava senza motivo. Addio
 
 Contento? Si, sono sincero non gli avrei dato un centesimo solo all’assistenza ed invece hanno ampiamente risolto il problema in questione.
 
-> *Questa newsletter è stata scritta con il mio [iPad Air M1.](https://amzn.to/43NgqRQ)*
+> *Questo articolo è stato scritto con il mio [iPad Air M1.](https://amzn.to/43NgqRQ)*
 > 
 > 
 
@@ -29,4 +29,4 @@ Contento? Si, sono sincero non gli avrei dato un centesimo solo all’assistenza
 > 
 > 
 
-Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).

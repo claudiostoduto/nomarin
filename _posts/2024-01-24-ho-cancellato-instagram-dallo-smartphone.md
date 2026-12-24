@@ -15,7 +15,7 @@ Non lo ho fatto per un discorso legato alla durata della batteria (pessima) del 
 
 **Mi sono veramente vergognato**, ve lo dico senza molti fronzoli. Alla fine ti fai i fatti degli altri e stop, non aggiungi chissà che cosa alla tua vita. Ok potrò sapere delle gravidanza di un amico o del matrimonio, ma oltre questo? Zero. Se voglio gli scrivo. Se ho rapporto gli scrivo. Se voglio mantenere i contatti gli scrivo e ci vediamo. Non così con i social. Mi stavo piano piano trasformando nel più classico dei boomer e, con un figlio alle porte, non mi pareva il caso. In passato avevo provato anche ad installare quella “protezione” software che hanno introdotto Apple e Google sui loro OS. Mi riferisco a quella limitazione temporale che possiamo andare ad inserire su una singola applicazione e che ci “blocca” l’accesso ad essa dopo un determinato periodo di tempo. Morale della favola non serve a niente, con un tap puoi continuare ad usare Instagram e compagnia andante senza problemi e non farti nemmeno un problema a riguardo.
 
-[Subscribe now](/newsletter/)
+
 
 È passato ormai qualche giorno e vi dirò, ogni tanto si parte il sentore di vedere e/o ricercare qualcosa ma poi il tutto si ferma subito senza il benché minimo problema. Vedremo nelle prossime settimane. Ad oggi, non ne sento realmente la mancanza. La mia vita va avanti lo stesso ed anzi sto facendo paradossalmente molte più cose perdendo molto meno tempo.
 

@@ -23,6 +23,6 @@ Di contro però possiamo dire che le nostre aspettative su questi prodotti erano
 
 ![Pasted Graphic.jpg](https://substack-post-media.s3.amazonaws.com/public/images/a6025d81-f5ce-4c32-8bf3-4095e48cabde_608x608.jpeg)Di colpo, a livello di comunicazione, abbiamo reso vecchi i Mac usciti nemmeno 6 mesi fa. A livello di performance, ad oggi, sappiamo che non c’è tutta questa differenza. Ma voi come vi sentireste nel comprare oggi un MacBook Air M3 sapendo che l’iPad ha già l’M4? Eh. Qui vi voglio.
 
-*Questa newsletter non è stata scritta a metà fra il  mio [iPad Air M1 e](https://amzn.to/43NgqRQ) MacBook Air [M1.](https://amzn.to/43NgqRQ)*
+*Questo articolo non è stato scritto a metà fra il  mio [iPad Air M1 e](https://amzn.to/43NgqRQ) MacBook Air [M1.](https://amzn.to/43NgqRQ)*
 
 *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***

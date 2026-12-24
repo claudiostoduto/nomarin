@@ -16,7 +16,7 @@ A metà circa della mia carriera, dovetti prendere una decisione. Dovevo sceglie
 
 Ad un certo punto si pose il problema di una chiamata da parte della concorrenza. Non volevano un’esclusiva, ma un aiuto ogni tanto. Mi sarebbe piaciuto, era una testata che avevo sempre seguito e che stimavo molto per il lavoro svolto. Mi sentivo onorato e molto estasiato da questa scelta. Chiesi il permesso anche se non doveva essere necessaria e mi fu negato. Non capii in quel momento che stavo sbagliando a far passare quel treno e che, essendo un freelance a partita iva, io potevo in realtà fare un po’ come mi pareva. Anzi se proprio devo essere onesto il mio “datore di lavoro” non era altro che un approfittatore della situazione che, non assumendo me ed i miei collaboratori, ma trattandoci come lavori occasionali diciamo che aggirava un po’ il sistema lavorativo italiano, come sempre no?
 
-[Iscriviti ora](/newsletter/)
+
 
 A conti fatti, quando fui cacciato per motivi economici proprio in mese prima dell’arrivo del covid, capii tutto e tante cose. Chiaramente ero cambiato, maturato ed avevo compreso tantissimi aspetti che in precedenza nemmeno mi immaginavo.
 
@@ -26,7 +26,7 @@ Se volete intraprendere quella strada, state certi che sicuramente non è un mon
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 > Vuoi fare dei [soldi gratis?](http://soldigratis.mrclaus.xyz/)
 > 

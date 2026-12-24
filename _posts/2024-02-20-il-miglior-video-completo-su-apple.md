@@ -21,4 +21,4 @@ A voi quello che ad oggi è il miglior video (nonché completo) in italiano sul 
 
 *[YouTube Jakidale.](https://www.youtube.com/watch?v=hfMMH1yYiok&pp=ygUIdGVjaGRhbGU%3D)*
 
-[Iscriviti ora](/newsletter/)
+

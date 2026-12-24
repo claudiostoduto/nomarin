@@ -35,10 +35,10 @@ E voi ci avete mai pensato?
 
 Fatemi sapere.
 
-*Questa newsletter è stata scritta con il mio [Macbook Air M1.](https://amzn.to/43NgqRQ)*
+*Questo articolo è stato scritto con il mio [Macbook Air M1.](https://amzn.to/43NgqRQ)*
 
 > *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 > 
-> Se volete supportare gratuitamente questa newsletter ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
+> Se volete supportare gratuitamente questo blog ricordatevi sempre di acquistare su Amazon partendo da [questo link](https://amzn.to/44C4aE5) o dal canale [Telegram In Offerta](https://t.me/inoffertapromo).
 > 
 >

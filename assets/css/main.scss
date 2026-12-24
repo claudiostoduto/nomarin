@@ -57,6 +57,6 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (max-width: 500px) { .home-grid { grid-template-columns: 1fr; } }
 
-.btn--telegram {
-  background-color: #2AABEE;
-}
+.btn--telegram, .btn--telegram:hover, .btn--telegram:visited { background-color: #2AABEE; border-color: #2AABEE; color: #fff; }
+.page-share { display: flex; flex-wrap: wrap; gap: .5rem; }
+.page-share .btn { margin: 0; }
