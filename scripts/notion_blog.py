@@ -262,14 +262,39 @@ def verso_sito(md, scarica):
 
 
 def confrontabile(md):
-    """Riduce le due scritture dello stesso testo alla stessa forma."""
+    """Testo, link e formato di ogni carattere, comunque siano scritti in Markdown."""
+    protetti = []
+
+    def proteggi(valore):
+        protetti.append(valore)
+        return f"\x01{len(protetti) - 1}\x02"
+
+    md = re.sub(r"<iframe\b[^>]*?embed/([\w-]{11}).*?</iframe>",
+                lambda m: proteggi(m[1]), md, flags=re.S)
+    md = re.sub(r"<code>(.*?)</code>|(?<!`)`([^`\n]+)`(?!`)",
+                lambda m: proteggi("`" + html.unescape(m[1] or m[2])), md)
+    md = re.sub(r"\\([\W_])", lambda m: proteggi(m[1]), md)
+    # Notion trasforma da solo in link i domini scritti nel testo.
+    md = re.sub(r"\[((?:<b>|<i>|\*)*)([^\]\s<*]+)((?:</b>|</i>|\*)*)\]\(https?://\2/?\)", r"\1\2\3", md)
+    md = re.sub(r"\]\(([^)\s]+)[^)]*\)", lambda m: proteggi(html.unescape(m[1])), md)
+    md = re.sub(r"^(\s*)[*+-]\s+", lambda m: m[1] + proteggi("- "), md, flags=re.M)
     md = html.unescape(md)
-    md = re.sub(r"\\(?=[^\w\s])", "", md)
-    md = re.sub(r"<iframe\b[^>]*?embed/([\w-]{11}).*?</iframe>", r"video:\1", md, flags=re.S)
-    md = re.sub(r"\*\*|__|</?b>", "§", md)
-    md = re.sub(r"(?<!\w)_|_(?!\w)|\*|</?i>", "¤", md)
-    md = re.sub(r"^(\s*)(¤|[-+])\s+", r"\1- ", md, flags=re.M)
-    return re.sub(r"[\s>§¤]*([§¤])[\s>§¤]*|[\s>]+", lambda m: "".join(sorted(set(re.findall("[§¤]", m[0])))) or " ", md).strip()
+    grassetto = corsivo = False
+    fuori = []
+    for t in re.findall(r"\x01\d+\x02|\*\*|\*|(?<!\w)_|_(?!\w)|</?[bi]>|\s+|.", md, re.S):
+        if t in ("**", "<b>", "</b>"):
+            grassetto = not grassetto
+        elif t in ("*", "_", "<i>", "</i>"):
+            corsivo = not corsivo
+        elif t[0] == "\x01":
+            valore = protetti[int(t[1:-1])]
+            if len(valore) == 1:
+                fuori.append((valore, grassetto, corsivo))
+            else:
+                fuori.append((valore, False, False))
+        elif not t.isspace() and t not in "[]>":
+            fuori.append((t, grassetto, corsivo))
+    return fuori
 
 
 # --- Intestazione degli articoli --------------------------------------------

@@ -19,6 +19,7 @@ for p, r in zip(pp, mds):
     else:
         ko += 1
         s = difflib.SequenceMatcher(None, a, b, autojunk=False)
-        d = [(a[max(0,i-15):j+15][:90], b[max(0,k-15):l+15][:90]) for t, i, j, k, l in s.get_opcodes() if t != "equal"]
+        J = lambda x: "".join(c + ("ᵇ" if g else "") + ("ⁱ" if k else "") for c, g, k in x)
+        d = [(J(a[max(0,i-8):j+8])[:110], J(b[max(0,k-8):l+8])[:110]) for t, i, j, k, l in s.get_opcodes() if t != "equal"]
         print("DIFF", f.name, len(d), d[:3])
 print("uguali", ok, "diversi", ko)
