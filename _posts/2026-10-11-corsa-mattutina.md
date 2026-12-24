@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 11 ottobre 2026"
 date: "2026-10-11 06:22:00 +0200"
 permalink: /running/2026-10-11-corsa-mattutina/
 excerpt: "Nuovo Record Personale sui 15 km a Torino: 15,27 km tra il centro e lungo Po con finale in spinta e PR sul segmento Mamma mia Ponte Sassi!"

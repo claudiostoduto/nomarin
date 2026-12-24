@@ -9,7 +9,7 @@ image: "https://substack-post-media.s3.amazonaws.com/public/images/2577f841-544a
 ---
 ![Screenshot 2024-09-08 alle 16.06.02.png](https://substack-post-media.s3.amazonaws.com/public/images/2577f841-544a-4e61-a1cd-7cf460f57278_2818x1678.png)Non sto sicuramente scoprendo l’acqua calda come si suol dire, però in circa 12 mesi provando e cambiando vari operatori sul mio numero secondario, ho trovato una sorta di “guida” per risparmiare qualcosa.
 
-Diciamo le cose come stanno. Siamo tra i paesi con le offerte mobile migliori nel rapporto costo/traffico a disposizione. Oggi come oggi con meno di 10 euro hai un pacchetto completo che ti permette di poter avere tutto sul tuo smartphone senza il minimo problema. Se poi come me vi mettete anche a monitorare quanto [consumate al mese](https://www.mrclaus.xyz/p/quanti-gb-consumi-in-un-mese-con), il gioco inizia a diventare ancora più interessante. Vi rendete conto che una tariffa piuttosto che un’altra vi possa bastare, per cui potete sceglier la miglior opzione in assoluto per voi.
+Diciamo le cose come stanno. Siamo tra i paesi con le offerte mobile migliori nel rapporto costo/traffico a disposizione. Oggi come oggi con meno di 10 euro hai un pacchetto completo che ti permette di poter avere tutto sul tuo smartphone senza il minimo problema. Se poi come me vi mettete anche a monitorare quanto [consumate al mese](/tecnologia/quanti-gb-consumi-in-un-mese-con/), il gioco inizia a diventare ancora più interessante. Vi rendete conto che una tariffa piuttosto che un’altra vi possa bastare, per cui potete sceglier la miglior opzione in assoluto per voi.
 
 Vi riassumo il mio “viaggio”:
 

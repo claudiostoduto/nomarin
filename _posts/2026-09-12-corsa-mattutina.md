@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 12 settembre 2026"
 date: "2026-09-12 08:16:00 +0200"
 permalink: /running/2026-09-12-corsa-mattutina/
 excerpt: "Analisi dettagliata della corsa mattutina a Torino: 10 km da record con il nuovo Personal Record di sempre!"

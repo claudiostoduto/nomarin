@@ -23,8 +23,14 @@ layout: default
 
       <div class="page-content">
         <div class="e-content">
-          {{ content }}
+          {{ content | replace: 'href="https://amzn.to', 'rel="sponsored nofollow noopener" href="https://amzn.to' }}
         </div>
+
+        {% if content contains 'amzn.to' %}
+          <p><small>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</small></p>
+        {% endif %}
+
+        {% include related-posts.html %}
 
         {% if page.share %}
           {% include social-share.html %}

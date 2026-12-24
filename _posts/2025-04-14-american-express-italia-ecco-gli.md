@@ -15,7 +15,7 @@ Con questo chiaramente non voglio dire di abbandonare Amex, anzi tutto il contra
 
 Valutate, per me ad oggi, non ha più senso pagare un canone così elevato per quel genere di prodotto, specie se lo trovo a meno se non gratis. In secondo luogo poi posso tranquillamente dire che i benefici ormai stanno piano piano decadendo. Io ho accumulato parecchi MR, ma se non usati al meglio o per le proprie esigenze, diventano inutili da usare ahimè o poco convenienti.
 
-> [Qui](https://www.mrclaus.xyz/p/perche-ho-cancellato-lamerican-express) vi racconto come mai ho chiuso a suo tempo la mia Platino.
+> [Qui](/finanza/perche-ho-cancellato-lamerican-express/) vi racconto come mai ho chiuso a suo tempo la mia Platino.
 > 
 > *Questo post è stato interamente scritto dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 > 

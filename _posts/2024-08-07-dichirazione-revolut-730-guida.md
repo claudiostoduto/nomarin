@@ -9,7 +9,7 @@ image: "https://substack-post-media.s3.amazonaws.com/public/images/166e9df5-660c
 ---
 ![](https://substack-post-media.s3.amazonaws.com/public/images/166e9df5-660c-4a62-80ea-0cc3bb771aa8_750x892.png)Negli ultimi anni, **[Revolut](https://revolut.com/referral/?referral-code=claudi53md!AUG1-24-AR-L1)** è diventata una delle piattaforme finanziarie più popolari per la gestione del denaro, grazie alla sua flessibilità, ai costi contenuti e alla facilità d'uso. Tuttavia, con la crescita dell'utilizzo di servizi finanziari digitali, cresce anche la necessità di sapere come dichiarare correttamente queste attività nel **modello 730**. 
 
-[Iscriviti ora](https://www.mrclaus.xyz/subscribe?)
+[Iscriviti ora](/newsletter/)
 
 **Cos'è Revolut?**
 
@@ -73,7 +73,7 @@ L'IVAFE (Imposta sul Valore delle Attività Finanziarie detenute all'Estero) è 
 
 Dichiarare Revolut nel modello 730 può sembrare complicato, ma seguendo questa guida potrai farlo senza problemi. Assicurati di raccogliere tutte le informazioni necessarie, compilare correttamente il Quadro RW e calcolare l'IVAFE in modo accurato. In questo modo, sarai in regola con le leggi fiscali italiane e potrai continuare a utilizzare Revolut senza preoccupazioni. Per ulteriori dubbi o per assistenza specifica, è sempre consigliabile consultare un commercialista esperto in materia fiscale.
 
-> Io uso Revolut quotidianamente anche con il [conto cointestato](https://www.mrclaus.xyz/p/revolut-conto-cointestato-10-minuti). Provalo, è gratis nel suo piano Standard e credimi che basta ed avanza. A seconda dei periodi, ti lascio un [link](https://revolut.com/referral/?referral-code=claudi53md!AUG1-24-AR-L1) con cui potrai [ricevere dei bonus](https://revolut.com/referral/?referral-code=claudi53md!AUG1-24-AR-L1) in fase di sottoscrizione.
+> Io uso Revolut quotidianamente anche con il [conto cointestato](/finanza/revolut-conto-cointestato-10-minuti/). Provalo, è gratis nel suo piano Standard e credimi che basta ed avanza. A seconda dei periodi, ti lascio un [link](https://revolut.com/referral/?referral-code=claudi53md!AUG1-24-AR-L1) con cui potrai [ricevere dei bonus](https://revolut.com/referral/?referral-code=claudi53md!AUG1-24-AR-L1) in fase di sottoscrizione.
 > 
 > 
 

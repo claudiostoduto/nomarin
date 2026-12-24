@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 20 settembre 2026"
 date: "2026-09-20 07:28:00 +0200"
 permalink: /running/2026-09-20-corsa-mattutina/
 excerpt: "Analisi dettagliata della corsa mattutina a Torino: 11,2 km con il secondo miglior tempo sui 10 km!"

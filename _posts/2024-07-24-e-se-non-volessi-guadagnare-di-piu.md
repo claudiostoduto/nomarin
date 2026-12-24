@@ -9,11 +9,11 @@ image: "https://substack-post-media.s3.amazonaws.com/public/images/83acec4f-267a
 ---
 ![url.jpg](https://substack-post-media.s3.amazonaws.com/public/images/83acec4f-267a-4d26-9e2f-4a4fe165d3d4_1030x664.jpeg)Nel percorso di ricostruzione finanziaria che sto attuando in primis con me stesso ed in secondo luogo nei confronti della mia famiglia, mi sono spesso scontrato con una delle più facili considerazioni che il tipico lavoratore italiano può effettuare: **lamentarsi del proprio stipendio basso.**
 
-Non facciamo discorsi classisti, economici o ancora peggio sindacali, ma è innegabile che molto spesso abbiamo a che fare con una serie di considerazioni che non puntano a mai a metterci in discussione ma a voler trovare una piaga in quello che è il nostro stipendio, quindi il nostro lavoro e nel trattamento che la nostra azienda ci riserva. Siamo sempre pronti a lamentarci in prima linea, senza mai fare una piccola autocritica. Nel mio [progetto costi 0](https://www.mrclaus.xyz/p/progetto-costi-0?utm_source=publication-search) ho iniziato a porre delle basi per cercare di ottimizzare quelle che sono le mie entrate e lavorare su di esse. Ho delle certezze nella vita e quindi mi concentro su di esse. Da buon figlio del consumismo e consumista attivo, continuavo ad immagazzinare spese e costi piuttosto che ottimizzare una delle tante cose che già avevo a mia disposizione da tempo. Ma ora basta, si cambia.
+Non facciamo discorsi classisti, economici o ancora peggio sindacali, ma è innegabile che molto spesso abbiamo a che fare con una serie di considerazioni che non puntano a mai a metterci in discussione ma a voler trovare una piaga in quello che è il nostro stipendio, quindi il nostro lavoro e nel trattamento che la nostra azienda ci riserva. Siamo sempre pronti a lamentarci in prima linea, senza mai fare una piccola autocritica. Nel mio [progetto costi 0](/finanza/progetto-costi-0/) ho iniziato a porre delle basi per cercare di ottimizzare quelle che sono le mie entrate e lavorare su di esse. Ho delle certezze nella vita e quindi mi concentro su di esse. Da buon figlio del consumismo e consumista attivo, continuavo ad immagazzinare spese e costi piuttosto che ottimizzare una delle tante cose che già avevo a mia disposizione da tempo. Ma ora basta, si cambia.
 
 ---
 
-[Iscriviti ora](https://www.mrclaus.xyz/subscribe?)
+[Iscriviti ora](/newsletter/)
 
 ---
 

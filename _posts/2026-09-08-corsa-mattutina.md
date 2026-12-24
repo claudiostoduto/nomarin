@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 8 settembre 2026"
 date: "2026-09-08 06:47:00 +0200"
 permalink: /running/2026-09-08-corsa-mattutina/
 excerpt: "Analisi dettagliata della corsa mattutina a Torino: quasi 8 km in perfetta progressione lungo il Po."

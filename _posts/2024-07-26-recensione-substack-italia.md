@@ -35,7 +35,7 @@ Problemi? 0. Nessuna manutenzione, nessun dettaglio da dover sistemare ogni volt
 
 L’indicizzazione non è il massimo, su questo ne sono ormai conscio. Però posso dirvi? Pace, mi interessa ma fino ad un certo punto sono molto più contento dei dialoghi costruttivi che possiamo creare fra di noi in privato piuttosto che veder crescere dei numeri. 
 
-[Condividi](https://www.mrclaus.xyz/p/recensione-substack-italia?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+[Condividi](/tecnologia/recensione-substack-italia/)
 
 *Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 

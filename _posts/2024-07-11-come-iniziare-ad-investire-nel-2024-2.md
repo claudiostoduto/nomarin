@@ -61,7 +61,7 @@ Questi sono solo esempi. Ogni situazione è diversa e va adattata alla propria r
 
 **Puntate precedenti.**
 
-* Step 1: [risparmiare](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024).
+* Step 1: [risparmiare](/finanza/come-iniziare-ad-investire-nel-2024/).
 
 *Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 

@@ -19,7 +19,7 @@ Inizio però ad avere bisogno non solo della mia vita, ma anche di tutto il rest
 
 Ovviamente per ognuno di essi ho sfruttato un diverso template che mi permette subito di avere pronta la nota come mi serve. Non ho fatto modifiche approfondite, ho scelto i layout presenti già di default.
 
-[Iscriviti ora](https://www.mrclaus.xyz/subscribe?)
+[Iscriviti ora](/newsletter/)
 
 In questo modo mi ritrovo uno storico completo e dettagliato, in base a quanto e come voglio scrivere, di ciò che è successo in giornata. È una buona abitudine che ho preso e che non voglio sicuramente rimuovere, anzi tutto il contrario se devo esser onesto. Diventando genitore poi, ammetto che è una bella manna dal cielo. Vedi i tanti progressi, i tanti cambiamenti tuoi e di tuo figlio. Insomma un approccio che, se condividete, secondo me è buona cosa portare avanti nel tempo. A me sta permettendo di capire molto più in maniera dettagliata ed approfondita determinate scelte, determinate considerazioni ed azioni che prendo o comportamenti che subisco. Mi serve e mi aiuta, parecchio.
 

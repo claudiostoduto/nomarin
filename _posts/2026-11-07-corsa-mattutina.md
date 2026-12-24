@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 7 novembre 2026"
 date: "2026-11-07 07:34:00 +0100"
 permalink: /running/2026-11-07-corsa-mattutina/
 excerpt: "Analisi della corsa mattutina a Torino: 4 km di recupero rigenerante a ritmo blando tra le vie del centro cittadino."
@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/dtnbbyjaq/image/upload/v1794116572/lkgg8rlsg8
 
 ## 🏃‍♂️ Analisi Sessione: Corsa Mattutina a Torino
 
-Una breve e rigenerante sessione domenicale con partenza alle 07:34 nel cuore di Torino. Un tracciato cittadino di 4,00 km esatti tra le vie del centro, pensato per far girare le gambe a ritmo blando e con uno sforzo cardiovascolare perfettamente controllato. 🏛️🌿
+Una breve e rigenerante sessione del sabato con partenza alle 07:34 nel cuore di Torino. Un tracciato cittadino di 4,00 km esatti tra le vie del centro, pensato per far girare le gambe a ritmo blando e con uno sforzo cardiovascolare perfettamente controllato. 🏛️🌿
 
 ---
 

@@ -9,7 +9,7 @@ image: "https://substack-post-media.s3.amazonaws.com/public/images/5b225d0f-8128
 ---
 ![](https://substack-post-media.s3.amazonaws.com/public/images/5b225d0f-8128-4e54-ba67-8cc51f64f3f0.heic)Di ritorna dalle vacanze di Natale, abbiamo sperimentato il viaggio in aereo con la compagnia di bandiera italiana **ITA** ed il nostro piccolo cucciolo a quattro zampe. Ricordo sempre che ho un barboncino nano di 6 chili molto vivace e che, tendenzialmente, rientra sempre nei limiti imposti dai pochi operatori di viaggio per stare in cabina con noi e non in stiva.
 
-Avevamo affrontato già i primi voli von [Volotea](https://www.mrclaus.xyz/p/volotea-come-prenotare-un-volo-con) con cui non avevamo avuto il minimo problema. Eravamo rimasti molto soddisfatti devo dire soprattutto dalla modalità di acquisto e dallo spazio alla fine disponibile per il nostro cane. Considerate sempre che noi viaggiamo in due, fra poco in tre, e che abbiamo quindi bisogno di avere uno zaino ed un trolley sempre con noi. Il cane quindi deve sfruttare lo spazio necessario fra le nostre gambe per starci insieme al trasportino.
+Avevamo affrontato già i primi voli von [Volotea](/viaggi/volotea-come-prenotare-un-volo-con/) con cui non avevamo avuto il minimo problema. Eravamo rimasti molto soddisfatti devo dire soprattutto dalla modalità di acquisto e dallo spazio alla fine disponibile per il nostro cane. Considerate sempre che noi viaggiamo in due, fra poco in tre, e che abbiamo quindi bisogno di avere uno zaino ed un trolley sempre con noi. Il cane quindi deve sfruttare lo spazio necessario fra le nostre gambe per starci insieme al trasportino.
 
 ## Come prenotare il biglietto per il vostro cane con ITA?
 

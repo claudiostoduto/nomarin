@@ -7,7 +7,7 @@ categories: [Tecnologia]
 tags: []
 image: "https://substack-post-media.s3.amazonaws.com/public/images/c07a3289-9bc8-4fe6-b05a-b42255fea188.heic"
 ---
-Da qualche settimana ormai sto usando le Note di Apple come grande aggregatore. Oltre ad essere le note condivise in famiglia, i veloci appunti presi e via dicendo, ci ho anche trasferito sopra il mio blog da [Notion](https://www.mrclaus.xyz/p/notion-vs-apple-notes).
+Da qualche settimana ormai sto usando le Note di Apple come grande aggregatore. Oltre ad essere le note condivise in famiglia, i veloci appunti presi e via dicendo, ci ho anche trasferito sopra il mio blog da [Notion](/tecnologia/notion-vs-apple-notes/).
 
 ![Immagine.heic](https://substack-post-media.s3.amazonaws.com/public/images/c07a3289-9bc8-4fe6-b05a-b42255fea188.heic)Fatta questa doverosa premessa, ho deciso quindi di passare ad utilizzare quello che per me era un semplice post-it gigante contenuto nel mio ecosistema Apple ad un vero e proprio accentratore generale di operazioni da fare. L’idea è venuta fuori da tutta una serie di video su YouTube di cui ultimo è stato [questo](https://youtu.be/0_44XEVOwek?si=sB8u9TAw1hxtDOQ6). Il buon Matt, come spesso ormai, è una pietra miliare nella mia vita tecnologica ed ispirazionale e lo seguo oramai da diversi anni in maniera costante. Mi sono piaciuti moltissimo alcuni suoi approcci al minimalismo e non solo salvo scontrarmi poi con concetti troppo estremi con cui non ero riuscito ad entrare in sintonia.
 

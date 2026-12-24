@@ -1,9 +1,12 @@
 ---
+permalink: /crescita-personale/il-piu-grosso-errore-che-feci-da/
+redirect_from:
+  - "/crescita personale/il-piu-grosso-errore-che-feci-da/"
 layout: post
 title: "Il più grosso errore che feci da giornalista"
 date: "2024-09-04 11:31:09 +0200"
 excerpt: "Fino a qualche anno fa ero un giornalista freelance e commisi più di qualche errore purtroppo."
-categories: [Crescita Personale]
+categories: [Crescita personale]
 tags: []
 image: "https://substack-post-media.s3.amazonaws.com/public/images/7dbeae69-62fd-4b4a-a328-c70482a5b4d1_886x886.jpeg"
 ---
@@ -13,7 +16,7 @@ A metà circa della mia carriera, dovetti prendere una decisione. Dovevo sceglie
 
 Ad un certo punto si pose il problema di una chiamata da parte della concorrenza. Non volevano un’esclusiva, ma un aiuto ogni tanto. Mi sarebbe piaciuto, era una testata che avevo sempre seguito e che stimavo molto per il lavoro svolto. Mi sentivo onorato e molto estasiato da questa scelta. Chiesi il permesso anche se non doveva essere necessaria e mi fu negato. Non capii in quel momento che stavo sbagliando a far passare quel treno e che, essendo un freelance a partita iva, io potevo in realtà fare un po’ come mi pareva. Anzi se proprio devo essere onesto il mio “datore di lavoro” non era altro che un approfittatore della situazione che, non assumendo me ed i miei collaboratori, ma trattandoci come lavori occasionali diciamo che aggirava un po’ il sistema lavorativo italiano, come sempre no?
 
-[Iscriviti ora](https://www.mrclaus.xyz/subscribe?)
+[Iscriviti ora](/newsletter/)
 
 A conti fatti, quando fui cacciato per motivi economici proprio in mese prima dell’arrivo del covid, capii tutto e tante cose. Chiaramente ero cambiato, maturato ed avevo compreso tantissimi aspetti che in precedenza nemmeno mi immaginavo.
 

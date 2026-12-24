@@ -12,6 +12,13 @@ layout: page
     {%- endcomment -%}
     {% include posts-paginated.html %}
   {%- else -%}
-    {% include posts-limit.html %}
+    {% assign shown = 0 %}
+    {% for entry in site.posts %}
+      {% unless entry.tags contains 'strava' %}
+        {% include entry.html %}
+        {% assign shown = shown | plus: 1 %}
+      {% endunless %}
+      {% if shown == 10 %}{% break %}{% endif %}
+    {% endfor %}
   {%- endif -%}
 </div>

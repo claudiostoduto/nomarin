@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 24 settembre 2026"
 date: "2026-09-24 06:36:00 +0200"
 permalink: /running/2026-09-24-corsa-mattutina/
 excerpt: "Sessione di corsa mattutina a Torino: 5,71 km chiusi a 7:10/km lungo le sponde del Po."

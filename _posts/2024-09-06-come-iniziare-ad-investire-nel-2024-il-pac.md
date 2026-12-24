@@ -47,7 +47,7 @@ Il PAC rappresenta un'ottima soluzione per chi vuole iniziare a investire in mod
 
 ### Quanto investire
 
-Sta a voi. Se avete seguito questo “viaggio” abbiamo già messo da parte il [fondo di emergenza](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-fondo-emergenza), abbiamo messo in piedi un [fondo pensione](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-fondo-pensione) ma, soprattutto ed all’inizio, abbiamo iniziato a risparmiare e fare budget. Quindi in base a tutti questi vostri calcoli con il vostro Excel sapete voi quanto potete mettere da parte e quanto vorreste investire.
+Sta a voi. Se avete seguito questo “viaggio” abbiamo già messo da parte il [fondo di emergenza](/finanza/come-iniziare-ad-investire-nel-2024-fondo-emergenza/), abbiamo messo in piedi un [fondo pensione](/finanza/come-iniziare-ad-investire-nel-2024-fondo-pensione/) ma, soprattutto ed all’inizio, abbiamo iniziato a risparmiare e fare budget. Quindi in base a tutti questi vostri calcoli con il vostro Excel sapete voi quanto potete mettere da parte e quanto vorreste investire.
 
 Fate una distinzione.
 
@@ -71,7 +71,7 @@ La seconda opzione, **quella che preferisco io** e che penso sia migliore per ta
 
 ### Cosa comprare
 
-Posso essere sincero? Ci sono tante opzioni, ma alla fine qui la scelta migliore è quella di comprare un buon **ETF** **diversificato** e via. Ne avevo parlato [qui](https://www.mrclaus.xyz/p/etf-swda-ishares?utm_source=publication-search). Ribadisco un indice come **l’SWDA** è la scelta migliore anche per chi è totalmente ignorante in materia. Hai tutto già dentro e/o nel caso ribilancia in automatico senza che tu debba fare realmente niente di operativo.
+Posso essere sincero? Ci sono tante opzioni, ma alla fine qui la scelta migliore è quella di comprare un buon **ETF** **diversificato** e via. Ne avevo parlato [qui](/finanza/etf-swda-ishares/). Ribadisco un indice come **l’SWDA** è la scelta migliore anche per chi è totalmente ignorante in materia. Hai tutto già dentro e/o nel caso ribilancia in automatico senza che tu debba fare realmente niente di operativo.
 
 In questo tipo di investimento chiaramente scegliete un ETF ad accumulazione. Non vi interessano i dividendi ora come ora, anche perché ci paghereste il 26% di tasse su ogni erogazione. Lasciate tutto lì nel suo montante e non ci pensate più.
 
@@ -123,13 +123,13 @@ Chiaramente questo step numero 5 è legato ai quei risparmi che abbiamo in più 
 
 **Puntate precedenti:**
 
-* Step 1: [risparmiare](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024).
+* Step 1: [risparmiare](/finanza/come-iniziare-ad-investire-nel-2024/).
 
-* Step 2: [azzerare i costi](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-2).
+* Step 2: [azzerare i costi](/finanza/come-iniziare-ad-investire-nel-2024-2/).
 
-* Step 3: [creare il fondo di emergenza](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-fondo-emergenza).
+* Step 3: [creare il fondo di emergenza](/finanza/come-iniziare-ad-investire-nel-2024-fondo-emergenza/).
 
-* Step 4: [il fondo pensione](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-fondo-pensione).
+* Step 4: [il fondo pensione](/finanza/come-iniziare-ad-investire-nel-2024-fondo-pensione/).
 
 *Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 12 ottobre 2026"
 date: "2026-10-12 08:08:00 +0200"
 permalink: /running/2026-10-12-corsa-mattutina/
 excerpt: "Analisi della corsa mattutina a Torino: 10 km lungo il Po e Parco del Valentino con PR sul segmento Parco e finale in progressione."

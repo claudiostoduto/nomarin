@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 17 settembre 2026"
 date: "2026-09-17 06:40:00 +0200"
 permalink: /running/2026-09-17-corsa-mattutina/
 excerpt: "Analisi dettagliata della corsa mattutina a Torino: 6,4 km tra i Murazzi e via Cairoli."

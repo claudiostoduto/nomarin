@@ -127,11 +127,11 @@ Consiglio finale? Una volta scelto il vostro comparto di riferimento, attivare l
 
 **Puntate precedenti:**
 
-* Step 1: [risparmiare](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024).
+* Step 1: [risparmiare](/finanza/come-iniziare-ad-investire-nel-2024/).
 
-* Step 2: [azzerare i costi](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-2).
+* Step 2: [azzerare i costi](/finanza/come-iniziare-ad-investire-nel-2024-2/).
 
-* Step 3: [creare il fondo di emergenza](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-fondo-emergenza).
+* Step 3: [creare il fondo di emergenza](/finanza/come-iniziare-ad-investire-nel-2024-fondo-emergenza/).
 
 *Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 

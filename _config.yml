@@ -1,5 +1,5 @@
 title: "Nomarin"
-description: "Un blog molto, molto lento"
+description: "Tecnologia, finanza personale e corsa, raccontate per esperienza"
 url: "https://nomar.in"
 
 
@@ -15,6 +15,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-feed
+  - jekyll-redirect-from
 
 logo: "/assets/images/logo.png" # path of site logo, e.g. "/assets/images/logo.png"
 
@@ -33,18 +34,6 @@ paginate_path: /page:num/
 category_archive_path: "/categories/#"
 tag_archive_path: "/tags/#"
 
-defaults:
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: post
-  - scope:
-      path: ""
-      type: pages
-    values:
-      layout: page
-
 # Liquid
 liquid:
   error_mode: strict
@@ -53,10 +42,6 @@ liquid:
 markdown: kramdown
 feed:
   path: atom.xml
-
-# Pagination - https://jekyllrb.com/docs/pagination/
-paginate: 10
-paginate_path: /page:num/
 
 # Collections
 collections:

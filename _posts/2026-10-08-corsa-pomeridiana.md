@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa pomeridiana"
+title: "Corsa pomeridiana del 8 ottobre 2026"
 date: "2026-10-08 14:13:00 +0200"
 permalink: /running/2026-10-08-corsa-pomeridiana/
 excerpt: "Analisi della corsa pomeridiana a Torino: 7,33 km lungo il Po e il centro cittadino con finale in netta progressione."

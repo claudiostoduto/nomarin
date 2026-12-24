@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 7 ottobre 2026"
 date: "2026-10-07 06:04:00 +0200"
 permalink: /running/2026-10-07-corsa-mattutina/
 excerpt: "Analisi della corsa mattutina post-gara a Torino: 7,32 km di recupero rigenerante a ritmo blando tra il centro e lungo Po."

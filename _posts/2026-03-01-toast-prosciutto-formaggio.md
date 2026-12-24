@@ -1,4 +1,7 @@
 ---
+permalink: /crescita-personale/toast-prosciutto-formaggio/
+redirect_from:
+  - "/crescita personale/toast-prosciutto-formaggio/"
 layout: post
 title: “Toast prosciutto e formaggio”
 date: "2026-03-01 15:07:00 +0100"

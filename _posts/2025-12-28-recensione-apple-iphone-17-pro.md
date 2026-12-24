@@ -26,7 +26,7 @@ Avevo una grande paura, specie venendo da un modello Pro Max, invece no. Cavolo.
 
 ## Fotocamera
 
-Si, si sente il passo in avanti. Arrivo da un [15 Pro Max](https://www.mrclaus.xyz/p/non-ho-venduto-liphone-15-pro-max), quindi non da un iPhone 12 con fotocamere del precedente secolo. Eppure, lo ammetto, c’è un abisso per me. La fotocamera 8x è di una comodità assurda se vi piace quel genere di fotografia. La camera anteriore vi permette finalmente di realizzare foto e video di livello, ci sono voluti sono 200mila anni. Tutto l’upgrade, sebbene venissi da due anni di differenza, per me è veramente rilevante.
+Si, si sente il passo in avanti. Arrivo da un [15 Pro Max](/tecnologia/non-ho-venduto-liphone-15-pro-max/), quindi non da un iPhone 12 con fotocamere del precedente secolo. Eppure, lo ammetto, c’è un abisso per me. La fotocamera 8x è di una comodità assurda se vi piace quel genere di fotografia. La camera anteriore vi permette finalmente di realizzare foto e video di livello, ci sono voluti sono 200mila anni. Tutto l’upgrade, sebbene venissi da due anni di differenza, per me è veramente rilevante.
 
 Io sono uno che punta e scatta, vi lascio qui qualche immagine al volo, per cui non sono e non mi ritengo un fotografo. Spesso i soggetti dei miei video sono i miei due figli per cui capitemi.
 

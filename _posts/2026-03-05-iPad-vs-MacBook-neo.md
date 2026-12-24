@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /iPad-vs-MacBook-neo/
 layout: post
 title: "MacBook Neo: perché preferire un iPad?"
 date: "2026-03-05 06:07:00 +0100"

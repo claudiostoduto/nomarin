@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 11 settembre 2026"
 date: "2026-09-11 09:58:00 +0200"
 permalink: /running/2026-09-11-corsa-mattutina/
 excerpt: "Analisi dettagliata della corsa mattutina a Torino: 5 km rigeneranti con un bel finale in accelerazione."

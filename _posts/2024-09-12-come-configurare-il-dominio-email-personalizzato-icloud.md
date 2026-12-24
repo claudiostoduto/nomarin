@@ -7,7 +7,7 @@ categories: [Tecnologia]
 tags: []
 image: "https://substack-post-media.s3.amazonaws.com/public/images/f099dec1-b0c1-4f90-8f27-e51233578643_1456x874.webp"
 ---
-![0ebacd6e-af67-4b43-862f-82b67dc137f5_1802x1082.jpeg.webp](https://substack-post-media.s3.amazonaws.com/public/images/f099dec1-b0c1-4f90-8f27-e51233578643_1456x874.webp)Giusto qualche settimana fa [avevamo parlato](https://www.mrclaus.xyz/p/icloud-con-il-dominio-email-personalizzato) di quanto fosse comoda la funzione inclusa in iCloud+ in merito agli indirizzi di posta elettronica configurabili con i domini web personalizzati. Nello specifico, e per capirci meglio, tutti quegli account di posta come ad esempio [hello@mrclaus.xyz](mailto:hello@mrclaus.xyz) e quindi non appoggiati ad un provider come la stessa Apple o Google con Gmail.
+![0ebacd6e-af67-4b43-862f-82b67dc137f5_1802x1082.jpeg.webp](https://substack-post-media.s3.amazonaws.com/public/images/f099dec1-b0c1-4f90-8f27-e51233578643_1456x874.webp)Giusto qualche settimana fa [avevamo parlato](/tecnologia/icloud-con-il-dominio-email-personalizzato/) di quanto fosse comoda la funzione inclusa in iCloud+ in merito agli indirizzi di posta elettronica configurabili con i domini web personalizzati. Nello specifico, e per capirci meglio, tutti quegli account di posta come ad esempio [hello@mrclaus.xyz](mailto:hello@mrclaus.xyz) e quindi non appoggiati ad un provider come la stessa Apple o Google con Gmail.
 
 Vediamo quindi **come configurare un dominio web su iCloud+** per utilizzare la posta elettronica personalizzata. Premettiamo che si può fare da iPad, iPhone e macOS. Io ho raccolto screen e passaggi da iPhone essendo veramente rapidissimo e con pochissimi tap da schiacciare.
 

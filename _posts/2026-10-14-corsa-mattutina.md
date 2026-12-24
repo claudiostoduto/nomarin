@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 14 ottobre 2026"
 date: "2026-10-14 08:03:00 +0200"
 permalink: /running/2026-10-14-corsa-mattutina/
 excerpt: "Analisi della corsa mattutina a Torino: 7 km tra le vie del centro e lungo Po con un ritmo costante e progressione finale."

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa pomeridiana"
+title: "Corsa pomeridiana del 9 ottobre 2026"
 date: "2026-10-09 14:20:00 +0200"
 permalink: /running/2026-10-09-corsa-pomeridiana/
 excerpt: "Analisi della corsa pomeridiana a Torino: 10 km lungo il Po con PR sul segmento 'corso casale da ponte gran madre a ponte regina margherita'."

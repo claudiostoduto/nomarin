@@ -1,4 +1,7 @@
 ---
+permalink: /crescita-personale/ciao-substack/
+redirect_from:
+  - "/crescita personale/ciao-substack/"
 layout: post
 title: "Substack, io scendo qui. Addio"
 date: "2026-02-19 10:10:00 +0100"
@@ -29,7 +32,7 @@ Ho creato una sezione Argomenti ed un Archivio. La prima per inserire le categor
 
 ![](https://res.cloudinary.com/dtnbbyjaq/image/upload/v1771493028/gcgmbxcxxjv4dax8nfrt.png)
 
-Ma non finisce qui. Ho reindirizzato il **dominio** [Mrclaus.xyz](Mrclaus.xyz) ad una pagina statica. Qui trovate quello che faccio in continuo aggiornamento. Non lo voglio tenere come blog ma come aggregatore di me stesso. Quindi non troverete pagine o blog post, solo una presentazione rapida con i vari link a contatti e/o progetti.
+Ma non finisce qui. Ho reindirizzato il **dominio** [Mrclaus.xyz](https://mrclaus.xyz) ad una pagina statica. Qui trovate quello che faccio in continuo aggiornamento. Non lo voglio tenere come blog ma come aggregatore di me stesso. Quindi non troverete pagine o blog post, solo una presentazione rapida con i vari link a contatti e/o progetti.
 
 ![](https://res.cloudinary.com/dtnbbyjaq/image/upload/v1771492745/xkdoxostn4hjg0iwcpvj.png)
 

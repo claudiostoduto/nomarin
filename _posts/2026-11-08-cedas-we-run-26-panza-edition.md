@@ -3,19 +3,19 @@ layout: post
 title: "Cedas We Run 26 (panza edition)"
 date: "2026-11-08 09:00:00 +0100"
 permalink: /running/2026-11-08-cedars-we-run-26-panza-edition/
-excerpt: "Nuovo Record Personale sui 10 km alla Cedars We Run 26: 10,02 km a 5:53 /km abbassando il personale a 58:52!"
+excerpt: "Nuovo Record Personale sui 10 km alla Cedas We Run 26: 10,02 km a 5:53 /km abbassando il personale a 58:52!"
 categories: [Running]
-tags: [running, running Torino, strava, Cedars We Run, gara 10km, personal record, run Torino, corse Torino, running club torino]
+tags: [running, running Torino, strava, Cedas We Run, gara 10km, personal record, run Torino, corse Torino, running club torino]
 image: "https://res.cloudinary.com/dtnbbyjaq/image/upload/v1794135944/lscibe3kihwoxcezccre.jpg"
 ---
 
 <figure>
-<img src="https://res.cloudinary.com/dtnbbyjaq/image/upload/v1794135944/lscibe3kihwoxcezccre.jpg" alt="Cedars We Run 26" />
+<img src="https://res.cloudinary.com/dtnbbyjaq/image/upload/v1794135944/lscibe3kihwoxcezccre.jpg" alt="Cedas We Run 26" />
 </figure>
 
-## 🏃‍♂️ Analisi Sessione: Cedars We Run 26 (panza edition)
+## 🏃‍♂️ Analisi Sessione: Cedas We Run 26 (panza edition)
 
-Giornata straordinaria a Torino alla **Cedars We Run 26**! Una gara da incorniciare, corsa con grandissima determinazione e chiusa con un fantastico **Nuovo Record Personale (PR) sui 10 km**: **58:52** (passo 5:53 /km), abbassando il precedente limite di 1 minuto e 4 secondi! 🏆🔥🎉
+Giornata straordinaria a Torino alla **Cedas We Run 26**! Una gara da incorniciare, corsa con grandissima determinazione e chiusa con un fantastico **Nuovo Record Personale (PR) sui 10 km**: **58:52** (passo 5:53 /km), abbassando il precedente limite di 1 minuto e 4 secondi! 🏆🔥🎉
 
 ---
 

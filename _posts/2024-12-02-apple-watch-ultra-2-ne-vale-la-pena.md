@@ -7,7 +7,7 @@ categories: [Tecnologia]
 tags: []
 image: "https://substack-post-media.s3.amazonaws.com/public/images/34b77a19-d332-45c1-9034-caad8ea515b6_1200x630.jpeg"
 ---
-![Apple-Watch-Ultra-on-Wrist-Pocket.jpg](https://substack-post-media.s3.amazonaws.com/public/images/34b77a19-d332-45c1-9034-caad8ea515b6_1200x630.jpeg)Lo bramavo, poi mi dicevo che era inutile. Lo volevo ma poi mi raccontavo che non serviva a niente. Alla fine ho ceduto. Ne abbiamo parlato in una vecchia puntata di [LIFE](https://www.mrclaus.xyz/s/life) e di come alla fine lo abbia pagato in realtà molto poco ma poi è divenuto un regalo per cui…ma di cosa parlo? Di **Apple Watch Ultra 2**.
+![Apple-Watch-Ultra-on-Wrist-Pocket.jpg](https://substack-post-media.s3.amazonaws.com/public/images/34b77a19-d332-45c1-9034-caad8ea515b6_1200x630.jpeg)Lo bramavo, poi mi dicevo che era inutile. Lo volevo ma poi mi raccontavo che non serviva a niente. Alla fine ho ceduto. Ne abbiamo parlato in una vecchia puntata di [LIFE](/categories/) e di come alla fine lo abbia pagato in realtà molto poco ma poi è divenuto un regalo per cui…ma di cosa parlo? Di **Apple Watch Ultra 2**.
 
 Ma torniamo a noi. Sicuramente passare da un Series 6 come nel mio caso a questo modello è stato un bel salto. Se non fosse stato un Ultra 2, probabilmente avrei preso il Serie 10 da 45mm. Con il senno di poi, visti i miei dubbi sulla dimensione più ampia, avrei scelto correttamente perché un display più grande ti permette di fare più cose che invece il modello più piccolo non ti permette.
 

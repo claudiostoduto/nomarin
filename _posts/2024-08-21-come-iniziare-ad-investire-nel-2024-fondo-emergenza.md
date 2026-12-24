@@ -21,13 +21,13 @@ Da cosa partiamo? Dai precedenti step. Abbiamo calcolato quali sono le spese fis
 
 Scelgo un conto corrente perché non voglio avere gli eventuali impedimenti di un conto deposito non svincolabile così con un semplice bonifico posso recuperare la somma in questione ed utilizzarla.
 
-* [BBVA](https://www.mrclaus.xyz/i/147959813/bbva):
+* BBVA:
 
-* [Isybank](https://www.mrclaus.xyz/i/147959813/isybank)**:**
+* Isybank**:**
 
 * N26:
 
-* [Revolut](https://www.mrclaus.xyz/i/147959813/revolut):
+* Revolut:
 
 **Pro**: denaro accessibile in qualsiasi istante.
 
@@ -53,9 +53,9 @@ Tutti ne parlano molto bene, io non lo utilizzo per altri motivi personali. Date
 
 **Puntate precedenti:**
 
-* Step 1: [risparmiare](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024).
+* Step 1: [risparmiare](/finanza/come-iniziare-ad-investire-nel-2024/).
 
-* Step 2: [azzerare i costi](https://www.mrclaus.xyz/p/come-iniziare-ad-investire-nel-2024-2).
+* Step 2: [azzerare i costi](/finanza/come-iniziare-ad-investire-nel-2024-2/).
 
 *Questa newsletter è stata interamente scritta dal mio [MacBook Air M1.](https://amzn.to/43NgqRQ)*
 

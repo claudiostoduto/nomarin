@@ -7,7 +7,7 @@ categories: [Finanza]
 tags: []
 image: "https://substack-post-media.s3.amazonaws.com/public/images/a16be9c3-db92-4e87-af03-9725f22875e9_1024x682.jpeg"
 ---
-![American-express-cosa-succede-se-non-paghi.jpeg](https://substack-post-media.s3.amazonaws.com/public/images/a16be9c3-db92-4e87-af03-9725f22875e9_1024x682.jpeg)Ho deciso di fare un esperimento per 365 giorni e di sottoscrivere **l’American Express Platinum Card**. Non è stata una scelta semplice per via del costo mensile, ma volevo capire i benefici e quali e quanti potessero essere e se questi migliorano la mia vita e quella della mia famiglia. Ve ne ho parlato su [LIFE](https://www.mrclaus.xyz/s/life) giusto sabato.
+![American-express-cosa-succede-se-non-paghi.jpeg](https://substack-post-media.s3.amazonaws.com/public/images/a16be9c3-db92-4e87-af03-9725f22875e9_1024x682.jpeg)Ho deciso di fare un esperimento per 365 giorni e di sottoscrivere **l’American Express Platinum Card**. Non è stata una scelta semplice per via del costo mensile, ma volevo capire i benefici e quali e quanti potessero essere e se questi migliorano la mia vita e quella della mia famiglia. Ve ne ho parlato su [LIFE](/categories/) giusto sabato.
 
 Se sei un viaggiatore esperto o desideri vivere esperienze uniche, l'American Express Platinum Card potrebbe essere la carta di credito perfetta per te. Con una serie di vantaggi esclusivi e privilegi di viaggio, questa carta si distingue per offrire un servizio premium ai suoi titolari. Scopriamo insieme alcuni dei principali vantaggi che rendono l'American Express Platinum Card così ambita:
 

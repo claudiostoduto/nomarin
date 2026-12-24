@@ -7,7 +7,7 @@ categories: [Tecnologia]
 tags: []
 image: "https://substack-post-media.s3.amazonaws.com/public/images/0260d6d5-de5e-4c1f-a01e-f498ee94ba0e_1200x630.jpeg"
 ---
-![url.jpg](https://substack-post-media.s3.amazonaws.com/public/images/0260d6d5-de5e-4c1f-a01e-f498ee94ba0e_1200x630.jpeg)Ammetto che l’evento di qualche giorno fa i cui **Apple** ha ufficialmente presentato la sua nuova gamma (quasi completa) di iPad ha fatto storcere il naso per diversi motivi. Primo fra tutti sicuramente il nuovo processore M4. Abbiamo già [analizzato](https://www.mrclaus.xyz/p/ipad-pro-m4-motivazione) la tipologia di scelta fatta da Apple in tal senso, ma non posso negare che questo abbia completamente cambiato i miei piani.
+![url.jpg](https://substack-post-media.s3.amazonaws.com/public/images/0260d6d5-de5e-4c1f-a01e-f498ee94ba0e_1200x630.jpeg)Ammetto che l’evento di qualche giorno fa i cui **Apple** ha ufficialmente presentato la sua nuova gamma (quasi completa) di iPad ha fatto storcere il naso per diversi motivi. Primo fra tutti sicuramente il nuovo processore M4. Abbiamo già [analizzato](/tecnologia/ipad-pro-m4-motivazione/) la tipologia di scelta fatta da Apple in tal senso, ma non posso negare che questo abbia completamente cambiato i miei piani.
 
 Già perché da qui ai prossimi mesi, magari verso Natale, avrei molto volentieri cambiato il mio MacBook Air M1 con un nuovo **M3 da 15 pollici.** L’idea era quella di passare, dopo quattro anni dal suo arrivo sul mercato, da una macchina piccola e compatta come il 13 pollici ad una un po’ più strutturata e comoda come il 15. Sto diventando vecchio quindi voglio schermi più grandi e comodi. A questo avrei aggiunto la nuova generazione di processori made by Apple andando a svecchiare ancora l’ottimo e potentissimo M1 a cui farei far girare persino il mio cuore se servisse per quanto va ancora bene. Non era e non è un’esigenza primaria, quanto invece un capriccio per tanti aspetti. In ottica però futura poteva avere un minimo di senso, sebbene sempre di un capriccio si trattasse.
 
@@ -25,4 +25,4 @@ Quindi le cose sono due:
 
 *Iscrivetevi al **[canale Telegram](https://t.me/mrclaus_xyz) per non perdervi nulla.***
 
-[Iscriviti ora](https://www.mrclaus.xyz/subscribe?)
+[Iscriviti ora](/newsletter/)

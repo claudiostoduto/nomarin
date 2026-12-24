@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa pomeridiana"
+title: "Corsa pomeridiana del 17 ottobre 2026"
 date: "2026-10-17 15:47:00 +0200"
 permalink: /running/2026-10-17-corsa-pomeridiana/
 excerpt: "Analisi della corsa pomeridiana a Castellamonte: 7,28 km tra le colline del Canavese con passo medio di 6:37 /km."

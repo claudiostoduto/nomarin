@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 3 novembre 2026"
 date: "2026-11-03 06:44:00 +0100"
 permalink: /running/2026-11-03-corsa-mattutina/
 excerpt: "Analisi della corsa mattutina a Torino: 8,32 km tra Borgo Vanchiglia e il Po a passo costante e brillante."

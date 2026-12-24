@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 6 settembre 2026"
 date: "2026-09-06 06:51:00 +0200"
 permalink: /running/2026-09-06-corsa-mattutina/
 excerpt: "Analisi dettagliata della corsa mattutina a Torino: 6 km tra le vie del centro e lungo Po con PR sul segmento Torino_lap."

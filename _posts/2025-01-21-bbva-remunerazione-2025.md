@@ -21,7 +21,7 @@ Diciamo che la seconda ipotesi va subito scartata. già perché ricordatevi semp
 
 ## Cosa fare?
 
-Personalmente continuerò ad usare BBVA. Ho da poco sottoscritto la loro [carta di credito](https://www.mrclaus.xyz/p/bbva-carta-di-credito) per cui ho tutto l’interesse nell’usarla per cercare di aumentare il plafond assegnato, di 600 euro, e di raggiungere i 6000 euro di spesa per non pagare il canone nemmeno il prossimo anno (il primo viene offerto dalla banca). 
+Personalmente continuerò ad usare BBVA. Ho da poco sottoscritto la loro [carta di credito](/finanza/bbva-carta-di-credito/) per cui ho tutto l’interesse nell’usarla per cercare di aumentare il plafond assegnato, di 600 euro, e di raggiungere i 6000 euro di spesa per non pagare il canone nemmeno il prossimo anno (il primo viene offerto dalla banca). 
 
 Ok la remunerazione è scesa ed è meno gustosa rispetto a prima, ricordiamoci sempre che parliamo e si tratta del lordo. Però schifo non fa dai. Certo cambia il contesto. Prima BBVA ha bloccato tutto per un bel po’ di mesi quindi ci garantiva una remunerazione fissa e costante. Ora invece avremo un prodotto che possiamo considerare dinamico e molto legato al mercato. Potrebbe quindi andare bene così come no. Non diventa quindi un’entrata fissa che possiamo mettere sempre a registro ogni mese. 
 

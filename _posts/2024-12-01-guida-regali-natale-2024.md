@@ -17,7 +17,7 @@ Scherzi a parte, a voi la lista.
 
 ---
 
-[Iscriviti ora](https://www.mrclaus.xyz/subscribe?)
+[Iscriviti ora](/newsletter/)
 
 ---
 

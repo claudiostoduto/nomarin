@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 31 ottobre 2026"
 date: "2026-10-31 07:04:00 +0200"
 permalink: /running/2026-10-31-corsa-mattutina/
 excerpt: "Analisi della corsa mattutina a Torino: 8 km tra il centro, Borgo Vanchiglia e Parco Michelotti con il traguardo della serie di 15 settimane di attività!"

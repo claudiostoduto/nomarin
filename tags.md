@@ -1,5 +1,5 @@
 ---
 layout: tags
-title: "Argomenti"
+title: "Tag"
 permalink: /tags/
 ---

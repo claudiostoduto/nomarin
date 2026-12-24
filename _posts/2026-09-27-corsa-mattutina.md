@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Corsa mattutina"
+title: "Corsa mattutina del 27 settembre 2026"
 date: "2026-09-27 07:18:00 +0200"
 permalink: /running/2026-09-27-corsa-mattutina/
 excerpt: "Nuovo Personal Record sui 10 km a Torino! Sessione da 11,18 km chiusa in progressione a 6:21/km."
