@@ -4,10 +4,9 @@ url: "https://nomar.in"
 
 
 # Configurazione Tema
+lang: "it"
 locale: "it-IT"
 date_format: "%d/%m/%Y"
-# Usiamo il remote_theme per forzare GitHub a caricare i file corretti se i locali sono corrotti
-remote_theme: "mmistakes/so-simple-theme@0128355ab62c20740a17775ee1df5382db472cb3"
 
 search_full_content: true
 
@@ -78,23 +77,20 @@ author:
   links:
     - title: Twitter
       url: https://twitter.com/mrclaus_xyz
-      icon: fab fa-twitter-square
     - title: Instagram
       url: https://instagram.com/mrclaus_xyz
-      icon: fab fa-instagram
    
 
 # Footer Links
 footer_links:
-  - title: Twitter
+  - title: Telegram
+    url: https://t.me/nomarinblog
+  - title: X
     url: https://twitter.com/mrclaus_xyz
-    icon: fab fa-twitter-square
   - title: Instagram
     url: https://instagram.com/mrclaus_xyz
-    icon: fab fa-instagram
   - title: Feed
-    url: atom.xml
-    icon: fas fa-rss-square
+    url: /atom.xml
 
 compress_html:
   clippings: all

@@ -1,0 +1,32 @@
+{%- comment -%}
+  Grafico dei passi di una corsa, letto dalle righe "**Km 1** — 5:34 /km" dell'articolo.
+  Parametri: testo = contenuto dell'articolo in HTML. Senza almeno 3 km non mostra nulla.
+{%- endcomment -%}
+{%- assign righe = include.testo | split: "<strong>Km " -%}
+{%- assign passi = "" -%}{%- assign lento = 0 -%}{%- assign veloce = 9999 -%}
+{%- for r in righe offset: 1 -%}
+  {%- assign nome = r | split: "</strong>" | first -%}
+  {%- unless nome contains "," or nome contains "(" -%}
+    {%- assign passo = r | split: "</strong> — " | slice: 1, 1 | first | split: " /km" | first | strip -%}
+    {%- if passo contains ":" and passo.size < 6 -%}
+      {%- assign ms = passo | split: ":" -%}
+      {%- assign s = ms[0] | times: 60 | plus: ms[1] -%}
+      {%- if s > lento -%}{%- assign lento = s -%}{%- endif -%}
+      {%- if s < veloce -%}{%- assign veloce = s -%}{%- endif -%}
+      {%- assign passi = passi | append: passo | append: "," -%}
+    {%- endif -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign passi = passi | split: "," -%}
+{%- if passi.size > 2 -%}
+{%- assign arco = lento | minus: veloce -%}{%- if arco < 1 -%}{%- assign arco = 1 -%}{%- endif -%}
+{%- assign da_segnare = true -%}
+<div class="bars{% if passi.size > 12 %} fitte{% endif %}" role="img" aria-label="Passo al chilometro: {{ passi | join: ', ' }}">
+  {%- for passo in passi -%}
+    {%- assign ms = passo | split: ":" -%}
+    {%- assign s = ms[0] | times: 60 | plus: ms[1] -%}
+    {%- assign h = lento | minus: s | times: 65 | divided_by: arco | plus: 35 -%}
+    <div{% if s == veloce and da_segnare %} class="f"{% assign da_segnare = false %}{% endif %} style="height:{{ h }}%"><span>{{ passo }}</span></div>
+  {%- endfor -%}
+</div>
+{%- endif -%}

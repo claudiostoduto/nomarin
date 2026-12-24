@@ -1,0 +1,9 @@
+{%- comment -%} Chilometri per le corse, minuti di lettura per gli altri articoli {%- endcomment -%}
+{%- assign km = "" -%}
+{%- if include.p.tags contains "strava" -%}
+  {%- assign pezzi = include.p.content | split: "Distanza:</strong> " -%}
+  {%- if pezzi.size > 1 -%}{%- assign km = pezzi[1] | split: " km" | first | strip -%}{%- endif -%}
+{%- endif -%}
+{%- if km != "" and km.size < 7 -%}{{ km }} km{%- else -%}
+{%- assign min = include.p.content | strip_html | number_of_words | divided_by: 200.0 | round -%}
+{%- if min < 1 -%}{%- assign min = 1 -%}{%- endif -%}{{ min }} min{%- endif -%}

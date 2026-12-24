@@ -1,0 +1,15 @@
+{% assign categoria = page.categories | first %}
+{% assign stessi = site.categories[categoria] %}
+{% assign totale = stessi | size %}
+{% if totale > 1 %}
+  {% for p in stessi %}{% if p.url == page.url %}{% assign qui = forloop.index0 %}{% endif %}{% endfor %}
+  <aside class="w sec">
+    <div class="sh"><h2>Leggi anche</h2><a class="u" href="{{ categoria | slugify | prepend: '/categories/#' | relative_url }}">{{ categoria }}</a></div>
+    {% for passo in (1..3) %}
+      {% if passo < totale %}
+        {% assign i = qui | plus: passo | modulo: totale %}
+        {% assign vicino = stessi[i] %}{% include riga.html p=vicino foto=true %}
+      {% endif %}
+    {% endfor %}
+  </aside>
+{% endif %}

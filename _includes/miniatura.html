@@ -1,0 +1,6 @@
+{%- assign src = include.p.image.path | default: include.p.image -%}
+{%- comment -%} Cloudinary prepara al volo una copia leggera della foto {%- endcomment -%}
+{%- assign piccola = "/image/upload/c_limit,f_auto,q_auto,w_" | append: include.w | append: "/v" -%}
+{%- if include.w == nil -%}{%- assign piccola = "/image/upload/c_limit,f_auto,q_auto,w_600/v" -%}{%- endif -%}
+{%- assign src = src | replace: "/image/upload/v", piccola -%}
+{%- if src -%}<span class="pic"><img class="u-photo" src="{% if src contains '://' %}{{ src | escape }}{% else %}{{ src | relative_url | escape }}{% endif %}" alt="" loading="{{ include.loading | default: 'lazy' }}"></span>{%- endif -%}

@@ -1,22 +1,25 @@
-# Articoli in evidenza in home: cambia o riordina i nomi dei file in _posts
-- titolo: Tecnologia
-  url: /categories/#tecnologia
-  posts:
-    - 2026-03-05-iPad-vs-MacBook-neo.md
-    - 2021-10-16-come-configurare-la-pec-aruba-su.md
-    - 2024-09-12-come-configurare-il-dominio-email-personalizzato-icloud.md
-    - 2021-12-07-postepay-apple-pay.md
-- titolo: Finanza
-  url: /categories/#finanza
-  posts:
-    - 2024-08-07-dichirazione-revolut-730-guida.md
-    - 2024-09-27-buono-fruttifero-postale-minore-conviene.md
-    - 2024-08-15-etf-swda-ishares.md
-    - 2024-06-27-come-iniziare-ad-investire-nel-2024.md
-- titolo: Running
-  url: /categories/#running
-  posts:
-    - 2026-10-18-perche-corro-come-la-corsa-mi-ha-cambiato-la-vita.md
-    - 2026-11-08-cedas-we-run-26-panza-edition.md
-    - 2026-11-01-recap-ottobre-running.md
-    - 2026-10-25-la-dieci-che-vale-non-competitiva-panza-edition.md
+# Fascia rossa in home: il grafico viene letto dai "Km" scritti nell'articolo
+gara:
+  post: 2026-11-08-cedas-we-run-26-panza-edition.md
+  numero: "58:52"
+  testo: "Nuovo record personale sui 10 km. Ogni colonna è un chilometro: più è alta, più andavo forte."
+
+# Articoli in evidenza: cambia o riordina i nomi dei file in _posts
+# foto: true mostra le copertine e vuole cinque articoli, il primo è il più grande
+sezioni:
+  - titolo: Tecnologia
+    url: /categories/#tecnologia
+    foto: true
+    posts:
+      - 2026-03-05-iPad-vs-MacBook-neo.md
+      - 2021-10-16-come-configurare-la-pec-aruba-su.md
+      - 2024-09-12-come-configurare-il-dominio-email-personalizzato-icloud.md
+      - 2021-12-07-postepay-apple-pay.md
+      - 2024-11-25-iduopad-il-mio-ipad-perfetto.md
+  - titolo: Finanza
+    url: /categories/#finanza
+    posts:
+      - 2024-08-07-dichirazione-revolut-730-guida.md
+      - 2024-09-27-buono-fruttifero-postale-minore-conviene.md
+      - 2024-08-15-etf-swda-ishares.md
+      - 2024-06-27-come-iniziare-ad-investire-nel-2024.md

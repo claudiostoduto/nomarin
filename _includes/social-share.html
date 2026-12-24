@@ -1,9 +1,0 @@
-{% assign u = page.url | absolute_url | url_encode %}
-{% assign t = page.title | url_encode %}
-<div class="page-share">
-  <a href="https://www.facebook.com/sharer/sharer.php?u={{ u }}" class="btn btn--facebook btn--small" target="_blank" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook" aria-hidden="true"></i> <span>Facebook</span></a>
-  <a href="https://twitter.com/intent/tweet?text={{ t }}&url={{ u }}" class="btn btn--twitter btn--small" target="_blank" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i> <span>Twitter</span></a>
-  <a href="https://www.linkedin.com/shareArticle?mini=true&url={{ u }}" class="btn btn--linkedin btn--small" target="_blank" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> <span>LinkedIn</span></a>
-  <a href="https://reddit.com/submit?title={{ t }}&url={{ u }}" class="btn btn--reddit btn--small" target="_blank" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-reddit" aria-hidden="true"></i> <span>Reddit</span></a>
-  <a href="https://t.me/share/url?url={{ u }}&text={{ t }}" class="btn btn--telegram btn--small" target="_blank" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-telegram-plane" aria-hidden="true"></i> <span>Telegram</span></a>
-</div>

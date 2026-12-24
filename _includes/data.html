@@ -1,0 +1,4 @@
+{%- comment -%} Data in italiano: {% include data.html d=post.date %} {%- endcomment -%}
+{%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
+{%- assign mi = include.d | date: "%-m" | minus: 1 -%}
+<time class="dt-published" datetime="{{ include.d | date_to_xmlschema }}">{{ include.d | date: "%-d" }} {{ mesi[mi] }} {{ include.d | date: "%Y" }}</time>

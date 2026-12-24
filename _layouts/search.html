@@ -1,11 +1,15 @@
 ---
-layout: page
+layout: default
 ---
-
-{{ content }}
-
-<form onsubmit="return false;">
-  <input type="input" id="search" class="search-input" placeholder="{{ site.data.text[site.locale].search_placeholder_text | default: 'Enter your search term...' }}" autofocus>
-</form>
-
-<div id="results"></div>
+<main id="main">
+  <header class="w ah"><h1>{{ page.title }}</h1>
+    <form id="cerca" role="search"><input type="search" id="search" name="q" placeholder="Cerca negli articoli" aria-label="Cerca negli articoli" autocomplete="off" autofocus></form>
+    <p id="conta" class="m" role="status"></p>
+  </header>
+  <div class="w" id="results"></div>
+</main>
+<script src="{{ '/assets/js/lunr/lunr.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/lunr/lunr.stemmer.support.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/lunr/lunr.it.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/search-data.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/cerca.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

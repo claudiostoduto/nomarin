@@ -1,22 +1,40 @@
 <!DOCTYPE html>
-<!--
-    So Simple Jekyll Theme 3.2.0
-    Copyright 2013-2019 Michael Rose - mademistakes.com | @mmistakes
-    Free for personal and commercial use under the MIT license
-    https://github.com/mmistakes/so-simple-theme/blob/master/LICENSE
--->
-<html lang="{{ page.lang | default: site.lang | default: 'en-US' }}" class="no-js">
-  {% include head.html %}
+<html lang="{{ page.lang | default: site.lang | default: 'it' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="preload" href="{{ '/assets/fonts/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/nomarin.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ site.feed.path | default: 'feed.xml' | prepend: '/' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ site.logo | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ site.logo | relative_url }}">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
+  <script data-goatcounter="https://nomarin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Vai al contenuto</a>
+  <header class="top">
+    <div class="w">
+      <a href="{{ '/' | relative_url }}" rel="home" aria-label="{{ site.title }}, home">{% include logo.html %}</a>
+      <nav aria-label="Menu">
+        {% for link in site.data.navigation %}<a href="{{ link.url | relative_url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.title }}</a>{% endfor %}
+      </nav>
+    </div>
+  </header>
 
-  <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %} {% if page.entries_layout == 'grid' %}page--wide{% endif %} {{ page.title | slugify }}">
-    {% include skip-links.html %}
-    {% include navigation.html %}
-    {% include masthead.html %}
+  {{ content }}
 
-    {{ content }}
-
-    {% include footer.html %}
-    {% include scripts.html %}
-  </body>
-
+  <footer>
+    <div class="w">
+      <a href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">{% include logo.html %}</a>
+      <p>{{ site.description }}. Da Torino.<br><small>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</small></p>
+      <div>
+        {% for link in site.footer_links %}<a href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.title }}</a>{% endfor %}
+      </div>
+    </div>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
 </html>
