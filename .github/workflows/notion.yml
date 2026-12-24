@@ -8,9 +8,9 @@ on:
     paths: ["_posts/**"]
   workflow_dispatch:
 
-# Un'esecuzione per volta: due insieme pubblicherebbero lo stesso articolo.
+# Una pubblicazione per volta: due insieme pubblicherebbero lo stesso articolo.
 concurrency:
-  group: notion
+  group: notion-${{ github.event_name == 'push' && github.run_id || 'pubblica' }}
 
 permissions:
   contents: write
@@ -58,14 +58,18 @@ jobs:
             gh workflow run condividi-social.yml -R "$GITHUB_REPOSITORY" -f post="$articolo" -f prova=false
           done
 
-  # Gli articoli caricati direttamente su GitHub vengono copiati in Notion.
+  # Gli articoli caricati direttamente su GitHub o modificati lì vengono copiati in Notion.
   importa:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
       NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      PRIMA: ${{ github.event.before }}
+      DOPO: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: pip install --quiet pyyaml==6.0.2
       - run: python3 scripts/notion_blog.py importa

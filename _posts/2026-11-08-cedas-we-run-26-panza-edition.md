@@ -74,4 +74,4 @@ L'analisi dei parziali evidenzia una partenza fortissima, una fase centrale soli
 
 ### 💡 Note e Sforzo Cardiaco
 
-Con una frequenza cardiaca media di **182 bpm** e una gara condotta tutta in spinta ad altissima intensità, la tenuta atletica è stata impeccabile [cite: 44]. Debutto spettacolare per le **Nike Vomero Plus**, capaci di restituire grande reattività e protezione lungo i 10 km, perfettamente assistite dal tracciamento dell'**Amazfit T-Rex 3 Pro** [cite: 44]! 💪🏃‍♂️
+Con una frequenza cardiaca media di **182 bpm** e una gara condotta tutta in spinta ad altissima intensità, la tenuta atletica è stata impeccabile. Debutto spettacolare per le **Nike Vomero Plus**, capaci di restituire grande reattività e protezione lungo i 10 km, perfettamente assistite dal tracciamento dell'**Amazfit T-Rex 3 Pro**! 💪🏃‍♂️

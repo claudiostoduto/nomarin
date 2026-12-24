@@ -1,6 +1,7 @@
 """Collega il database "Blog Nomarin" di Notion agli articoli in _posts.
 
-  importa   crea in Notion gli articoli di _posts che non ci sono ancora
+  importa   crea in Notion gli articoli di _posts che non ci sono ancora e
+            aggiorna quelli modificati direttamente su GitHub (da PRIMA a DOPO)
   pubblica  porta sul sito gli articoli "Da pubblicare" e toglie i "Da ritirare"
   conferma  aggiorna lo Stato in Notion, dopo che il push è riuscito
 
@@ -13,6 +14,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import unicodedata
@@ -120,13 +122,16 @@ def verso_notion(corpo):
     corpo = re.sub(r"<(https?://[^>\s]+)>", r"[\1](\1)", corpo)
     corpo = re.sub(r"\]\((/[^)]*)\)", lambda m: f"]({SITO}{m[1]})", corpo)
 
+    # Notion non riconosce ** attaccati a una parola: <b> non è ambiguo.
+    corpo = re.sub(r"(?<!\*)\*\*(?=[^\s*])([^*\n]+?)(?<=\S)\*\*(?!\*)", r"<b>\1</b>", corpo)
+
     righe = []
     for riga in corpo.split("\n"):
         pulita = riga.strip()
         prima = righe[-1] if righe else ""
-        inizia_blocco = re.match(r"([-*+]|\d+\.)\s|#{1,6}\s|[>|<]|!\[|-{3,}$|\*{3,}$", pulita)
+        inizia_blocco = re.match(r"([-*+]|\d+\.)\s|#{1,6}\s|[>|]|<embed|!\[|-{3,}$|\*{3,}$", pulita)
         if pulita and prima.strip() and not inizia_blocco \
-                and not re.match(r"\s*(#{1,6}\s|\||!\[|<|-{3,}$)", prima):
+                and not re.match(r"\s*(#{1,6}\s|\||!\[|<embed|-{3,}$)", prima):
             # Continua il paragrafo o la voce di elenco precedente.
             a_capo = prima.endswith("  ")
             righe[-1] = prima.rstrip() + ("<br />" if a_capo else " ") + pulita
@@ -375,19 +380,54 @@ def scheda(percorso, nomi_tag):
     return nuova
 
 
+def modificati():
+    prima, dopo = os.environ.get("PRIMA"), os.environ.get("DOPO")
+    if not prima or set(prima) == {"0"}:
+        return []
+    out = subprocess.run(
+        ["git", "-c", "core.quotepath=off", "diff", "--name-only", "--diff-filter=M",
+         prima, dopo, "--", "_posts"], check=True, capture_output=True, text=True).stdout
+    return [f for f in out.splitlines() if f.endswith(".md")]
+
+
+def riporta(pagina, percorso, nomi_tag):
+    """Copia in Notion una modifica fatta su GitHub, se lì non si sta lavorando."""
+    stato = pagina["properties"]["Stato"]["status"]["name"]
+    if stato not in ("Pubblicato", "Ritirato"):
+        print(f"::warning::{percorso}: in Notion è \"{stato}\", non lo sovrascrivo")
+        return
+    nuova = scheda(percorso, nomi_tag)
+    notion("PATCH", f"pages/{pagina['id']}", {"properties": nuova["properties"]})
+    attuale = notion("GET", f"pages/{pagina['id']}/markdown?markdown_version=v2")["markdown"]
+    atteso = confrontabile(verso_sito(nuova["markdown"], str))
+    try:
+        uguale = confrontabile(verso_sito(attuale, str)) == atteso
+    except DaCorreggere:
+        uguale = False
+    if not uguale:
+        notion("PATCH", f"pages/{pagina['id']}/markdown", {
+            "type": "replace_content", "replace_content": {"new_str": nuova["markdown"]},
+            "markdown_version": "v2"})
+    print(f"Aggiornato in Notion: {percorso}")
+
+
 def importa():
-    gia, ids, nomi_tag = set(), set(), {}
+    gia, ids, nomi_tag = {}, {}, {}
     for p in pagine():
-        gia.add(testo(p, "File"))
-        ids.add(p["id"])
+        gia[testo(p, "File")] = ids[p["id"]] = p
         for t in p["properties"]["Tag"]["multi_select"]:
             nomi_tag[t["name"].casefold()] = t["name"]
     creati = errori = 0
+    cambiati = set(modificati())
     for f in sorted(POSTS.glob("*.md")):
         m = re.search(r'^notion_id: "([^"]+)"', f.read_text(encoding="utf-8"), re.M)
-        if f.as_posix() in gia or (m and m[1] in ids):
+        pagina = gia.get(f.as_posix()) or (m and ids.get(m[1]))
+        if pagina and f.as_posix() not in cambiati:
             continue
         try:
+            if pagina:
+                riporta(pagina, f, nomi_tag)
+                continue
             notion("POST", "pages", scheda(f, nomi_tag))
             creati += 1
         except Exception as e:
