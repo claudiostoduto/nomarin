@@ -4,21 +4,38 @@ layout: page
 
 {{ content }}
 
-<div class="entries-{{ page.entries_layout | default: 'list' }}">
-  {%- if site.plugins contains 'jekyll-paginate' and page.paginate or site.gems contains 'jekyll-paginate' and page.paginate -%}
-    {%- comment -%}
-      Add paginator.posts loop if jekyll-paginate plugin is enabled
-      and page.paginate == true
-    {%- endcomment -%}
-    {% include posts-paginated.html %}
-  {%- else -%}
-    {% assign shown = 0 %}
-    {% for entry in site.posts %}
-      {% unless entry.tags contains 'strava' %}
-        {% include entry.html %}
-        {% assign shown = shown | plus: 1 %}
-      {% endunless %}
-      {% if shown == 10 %}{% break %}{% endif %}
-    {% endfor %}
-  {%- endif -%}
+<p class="home-intro">Ciao, sono Mr. Claus. Scrivo di tecnologia che uso davvero, di come gestisco i miei soldi e delle mie corse a Torino. <a href="{{ '/chi-sono/' | relative_url }}">Chi sono</a></p>
+
+{% for section in site.data.home %}
+  <section class="home-section">
+    <h2>{{ section.titolo }}</h2>
+    <div class="home-grid">
+      {% for name in section.posts %}
+        {% assign path = '_posts/' | append: name %}
+        {% assign post = site.posts | where: 'path', path | first %}
+        {% if post %}
+          <a class="home-card" href="{{ post.url | relative_url }}">
+            {% if post.image %}<img src="{{ post.image }}" alt="" loading="lazy">{% endif %}
+            <span>{{ post.title }}</span>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <p><a href="{{ section.url | relative_url }}">Tutti gli articoli di {{ section.titolo }} &rarr;</a></p>
+  </section>
+{% endfor %}
+
+<h2>Ultimi articoli</h2>
+<div class="entries-list">
+  {% assign shown = 0 %}
+  {% for entry in site.posts %}
+    {% unless entry.tags contains 'strava' %}
+      {% include entry.html %}
+      {% assign shown = shown | plus: 1 %}
+    {% endunless %}
+    {% if shown == 5 %}{% break %}{% endif %}
+  {% endfor %}
 </div>
+<p><a href="{{ '/posts/' | relative_url }}">Vai all'archivio &rarr;</a></p>
+
+{% include newsletter.html %}

@@ -22,8 +22,12 @@ layout: default
       </div>
 
       <div class="page-content">
+        {% if page.last_modified_at %}
+          <p class="updated">Aggiornato il {{ page.last_modified_at | date: "%d/%m/%Y" }}</p>
+        {% endif %}
+        <nav class="post-toc" aria-label="Indice" hidden><strong>In questo articolo</strong><ul></ul></nav>
         <div class="e-content">
-          {{ content | replace: 'href="https://amzn.to', 'rel="sponsored nofollow noopener" href="https://amzn.to' }}
+          {{ content | replace: '<img ', '<img loading="lazy" ' | replace: 'href="https://amzn.to', 'rel="sponsored nofollow noopener" href="https://amzn.to' }}
         </div>
 
         {% if content contains 'amzn.to' %}
@@ -45,3 +49,17 @@ layout: default
     </div>
   </article>
 </main>
+
+<script>
+  (function () {
+    var titles = document.querySelectorAll('.e-content h2[id]');
+    var nav = document.querySelector('.post-toc');
+    if (!nav || titles.length < 3) return;
+    titles.forEach(function (h) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = '#' + h.id; a.textContent = h.textContent;
+      li.appendChild(a); nav.querySelector('ul').appendChild(li);
+    });
+    nav.hidden = false;
+  })();
+</script>
