@@ -44,9 +44,6 @@ layout: default
       {{ testo }}
     </div>
     {% if content contains "amzn.to" %}<p class="nota">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</p>{% endif %}
-    {% if page.tags.size > 0 %}
-      <p class="tags">{% assign tags = page.tags | uniq %}{% for tag in tags %}<a href="{{ tag | slugify | prepend: '/tags/#' | relative_url }}" rel="tag">{{ tag }}</a>{% endfor %}</p>
-    {% endif %}
     {% if page.share %}{% include condividi.html %}{% endif %}
   </article>
 

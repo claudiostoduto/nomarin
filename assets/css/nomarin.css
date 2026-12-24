@@ -91,6 +91,12 @@ h1,h2,h3{text-wrap:balance;overflow-wrap:break-word}
 .toc a{display:block;padding:5px 0}
 .toc a:hover{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:4px}
 .e{overflow-wrap:break-word}
+.e-content :is(p,li,dd){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}
+.e-content :is(td,th,figcaption) :is(p,li){text-align:left}
+.e :is(p,li):has(code){text-align:left}
+.e code{hyphens:none;-webkit-hyphens:none}
+.e p{margin-bottom:1.15em}
+.e :is(li,td) p:last-child{margin-bottom:0}
 .e h3{font-size:20px;margin:1.6em 0 .5em}
 .e h4{margin:1.4em 0 .4em}
 .e :is(ul,ol){padding-left:1.2em;margin-bottom:1.15em}
@@ -99,6 +105,7 @@ h1,h2,h3{text-wrap:balance;overflow-wrap:break-word}
 .e hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 .e h2 a,.e h3 a{text-decoration:none}
 .e img{height:auto;max-height:86vh;margin:28px 0;border-radius:14px}
+.e figure{margin:28px 0}
 .e figure img{margin:0}
 .e figcaption{font-size:15px;color:var(--mut)}
 .e .doppia{display:none}
@@ -117,8 +124,6 @@ h1,h2,h3{text-wrap:balance;overflow-wrap:break-word}
 .e details{border-top:1px solid var(--line);padding:12px 0}
 .e summary{font-weight:500;cursor:pointer}
 .nota{color:var(--mut);font-size:15px;margin-top:28px}
-.tags{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:32px;font-size:15px;color:var(--mut)}
-.tags a:hover{color:var(--ink)}
 .sr span{padding:8px 6px 8px 0;color:var(--mut)}
 .sr a:hover{background:var(--line)}
 .ft p+p,footer p+p{margin-top:8px}
