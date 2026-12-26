@@ -2,6 +2,12 @@
 filtri: [Tecnologia, Finanza, Running, Crescita personale]
 quanti: 40
 
+# Dopo quanti articoli compare in home il banner del canale Telegram delle offerte
+banner_dopo: 5
+
+# Argomenti i cui articoli non mostrano il banner
+banner_escludi: [Crescita personale]
+
 # Delle corse di Strava, in home compaiono solo quelle con uno di questi tag. Le altre restano in archivio.
 corse_in_elenco: [gara 10km, Deejay Ten, recap mensile]
 

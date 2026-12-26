@@ -36,7 +36,7 @@ layout: default
       {% assign a = p.date | date: "%Y" %}
       {% if a != anno %}{% assign anno = a %}<h2 class="y">{{ anno }}</h2>{% endif %}
       {% include riga.html p=p %}
-      {% assign n = n | plus: 1 %}{% if n == site.data.home.quanti %}{% break %}{% endif %}
+      {% assign n = n | plus: 1 %}{% if n == site.data.home.banner_dopo %}{% include offerte.html %}{% endif %}{% if n == site.data.home.quanti %}{% break %}{% endif %}
     {% endfor %}
   </div>
   <p class="x"><a href="{{ '/posts/' | relative_url }}">Tutti i {{ site.posts.size }} articoli</a> <a href="{{ '/categories/#running' | relative_url }}">Tutte le corse</a></p>

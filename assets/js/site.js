@@ -9,6 +9,7 @@
       filtri.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === scelto); });
       var titolo = null, visibili = 0;
       Array.prototype.forEach.call(elenco.children, function (el) {
+        if (el.classList.contains('off')) return;
         if (el.classList.contains('y')) {
           if (titolo) titolo.hidden = !visibili;
           titolo = el; visibili = 0;

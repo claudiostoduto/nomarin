@@ -47,5 +47,7 @@ layout: default
     {% if page.share %}{% include condividi.html %}{% endif %}
   </article>
 
+  {% unless site.data.home.banner_escludi contains cat %}{% include offerte.html %}{% endunless %}
+
   {% include leggi-anche.html %}
 </main>
