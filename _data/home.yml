@@ -8,7 +8,7 @@ banner_dopo: 5
 # Argomenti i cui articoli non mostrano il banner
 banner_escludi: [Crescita personale]
 
-# Delle corse di Strava, in home compaiono solo quelle con uno di questi tag. Le altre restano in archivio.
+# Delle corse di Strava (tag strava e categoria Running), in home compaiono solo quelle con uno di questi tag. Le altre restano in archivio.
 corse_in_elenco: [gara 10km, Deejay Ten, recap mensile]
 
 # Guide in fondo alla home: nomi dei file in _posts

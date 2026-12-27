@@ -4,7 +4,7 @@ layout: default
 {% assign tag_racconti = site.data.home.corse_in_elenco %}
 {% assign ultimo = nil %}{% assign corsa = nil %}
 {% for p in site.posts %}
-  {% if p.tags contains "strava" %}
+  {% if p.tags contains "strava" and p.categories contains "Running" %}
     {% if corsa == nil and p.content contains "Distanza:</strong>" %}{% assign corsa = p %}{% endif %}
   {% elsif ultimo == nil %}{% assign ultimo = p %}{% endif %}
   {% if corsa and ultimo %}{% break %}{% endif %}
@@ -28,7 +28,7 @@ layout: default
   <div id="elenco">
     {% assign n = 0 %}{% assign anno = "" %}
     {% for p in site.posts %}
-      {% if p.tags contains "strava" %}
+      {% if p.tags contains "strava" and p.categories contains "Running" %}
         {% assign mostra = false %}
         {% for t in tag_racconti %}{% if p.tags contains t %}{% assign mostra = true %}{% endif %}{% endfor %}
         {% unless mostra %}{% continue %}{% endunless %}
