@@ -274,6 +274,28 @@ dash.draw('grafico-andamento', (el) => {
   barre(el, r.data, {chiave: 'periodo', stretto: r.data.length > 12, aria: 'Visite: ' + r.data.map((d) => `${d.etichetta} ${d.visite}`).join(', '), colore: () => dash.colors[0], valore: (d) => r.data.length <= 12 || d.visite === top, asse: (d) => d.breve});
 });
 
+// Media kit: il PDF nasce qui nel browser, dai dati già aperti.
+let pdf;
+const esitoMk = $('mk-esito'), scarica = (f) => { const a = document.createElement('a'), u = URL.createObjectURL(f); a.href = u; a.download = f.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); };
+$('mediakit').addEventListener('click', async (e) => {
+  const b = e.currentTarget;
+  b.disabled = true; esitoMk.textContent = 'Preparo il PDF…';
+  try {
+    if (!pdf) {
+      if (!window.jspdf) await carica('/assets/js/jspdf.umd.min.js');
+      if (!window.mediaKit) await carica('/assets/js/mediakit.js');
+      const t = $('mk-info'), canali = [...t.content.querySelectorAll('a')].map((a) => [a.textContent, '@' + a.href.replace(/\/+$/, '').split('/').pop(), a.href]);
+      pdf = await window.mediaKit(fonti, {articoli: +t.dataset.articoli, anno: t.dataset.anno, email: t.dataset.email, canali});
+    }
+    scarica(pdf);
+    const puo = !!navigator.canShare?.({files: [pdf]});
+    $('condividi').hidden = !puo;
+    esitoMk.textContent = `PDF scaricato: ${pdf.name}.` + (puo ? ' Con “Condividi il PDF” puoi allegarlo subito a un’email.' : ' Ora puoi allegarlo a un’email.');
+  } catch (x) { console.error(x); esitoMk.textContent = 'Non sono riuscito a creare il PDF. Riprova tra poco.'; }
+  b.disabled = false;
+});
+$('condividi').addEventListener('click', () => navigator.share({files: [pdf], title: 'Nomarin, media kit'}).catch((x) => { if (x.name !== 'AbortError') esitoMk.textContent = 'Condivisione non riuscita: usa il file scaricato.'; }));
+
 aggiorna();
 let larghezza = innerWidth;
 addEventListener('resize', () => { if (innerWidth !== larghezza) { larghezza = innerWidth; disegna(); } });

@@ -16,6 +16,9 @@ privata: true
 .st-in button:disabled{opacity:.5;cursor:default}
 .st .dash-select{font-family:inherit;color:var(--ink);background-color:var(--bg);border:1px solid var(--line);border-radius:14px;padding:0 12px}
 .st .vn-esci{margin-top:0}
+.st .st-mk{background:var(--ink);color:var(--bg);font-weight:500}
+.st .st-mk:disabled{opacity:.5}
+#mk-esito:empty{display:none}
 .st .vn-h1,.st .vn-num{font-weight:500;letter-spacing:-.03em}
 .st .vn-h1:focus{outline:0}
 .vn{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:grid;gap:var(--cds-gap-lg);max-width:1120px;margin:0 auto}
@@ -82,9 +85,12 @@ privata: true
       <label class="vn-pick">Periodo da guardare
         <select class="dash-select" id="periodo" data-draw="periodo" data-source="periodi"></select>
       </label>
+      <button type="button" class="vn-btn vn-esci st-mk" id="mediakit">Media kit PDF</button>
+      <button type="button" class="vn-btn vn-esci" id="condividi" hidden>Condividi il PDF</button>
       <button type="button" class="vn-btn vn-esci" id="blocca">Blocca</button>
     </div>
   </header>
+  <p class="vn-note" id="mk-esito" role="status"></p>
 
   <section class="vn-cards">
     <div class="vn-card" id="card-visite" data-embeddable>
@@ -161,4 +167,5 @@ privata: true
   </details>
 </div>
 </main>
-<script src="/assets/js/statistiche.js" defer></script>{% endraw %}
+{% endraw %}{% assign primo = site.posts | last %}<template id="mk-info" data-articoli="{{ site.posts | size }}" data-anno="{{ primo.date | date: '%Y' }}" data-email="{{ site.author.email }}">{% for l in site.footer_links %}{% if l.url contains '://' %}<a href="{{ l.url }}">{{ l.title }}</a>{% endif %}{% endfor %}</template>
+<script src="/assets/js/statistiche.js?v={{ site.time | date: '%s' }}" defer></script>
