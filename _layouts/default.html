@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="{{ site.logo | relative_url }}">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
-  <script data-goatcounter="https://nomarin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  {% if page.privata %}<meta name="robots" content="noindex, nofollow">{% else %}<script data-goatcounter="https://nomarin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 </head>
 <body>
   <a class="skip" href="#main">Vai al contenuto</a>

@@ -1,0 +1,164 @@
+---
+layout: default
+title: "Statistiche"
+permalink: /statistiche/
+sitemap: false
+privata: true
+---
+{% raw %}<style>
+.w{max-width:1080px}
+.st{--color-fg:var(--ink);--color-fg-muted:var(--mut);--color-bg:var(--bg);--color-panel:var(--bg);--color-border-line:var(--line);--color-ok:light-dark(#12793a,#4cc27a);--color-bad:light-dark(#c4121f,#ff6b74);--font-anthropic-sans:Geist,Arial,sans-serif;--font-anthropic-serif:Geist,Arial,sans-serif;--cds-gap-lg:20px;--cds-pad-lg:20px;--cds-radius:16px;--cds-chart-muted:light-dark(#cfcfcf,#454545);--cds-chart-grid:var(--line);--cds-chart-axis:var(--mut);--cds-text-secondary:var(--mut);--cds-surface-popover:var(--bg);--cds-border:var(--line);--cds-shadow-popover:0 4px 16px #0003;padding-block:28px 20px}
+.st-in{max-width:420px;margin:40px auto;display:grid;gap:12px}
+.st-in h1{font-size:30px;line-height:1.15}
+.st-in p{color:var(--mut)}
+.st-in input{font:inherit;font-size:18px;width:100%;min-height:50px;padding:0 16px;border:0;border-radius:14px;background:var(--t);color:var(--ink)}
+.st-in button{font:inherit;font-weight:500;min-height:50px;border:0;border-radius:14px;background:var(--ink);color:var(--bg);cursor:pointer}
+.st-in button:disabled{opacity:.5;cursor:default}
+.st .dash-select{font-family:inherit;color:var(--ink);background-color:var(--bg);border:1px solid var(--line);border-radius:14px;padding:0 12px}
+.st .vn-esci{margin-top:0}
+.st .vn-h1,.st .vn-num{font-weight:500;letter-spacing:-.03em}
+.st .vn-h1:focus{outline:0}
+.vn{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:grid;gap:var(--cds-gap-lg);max-width:1120px;margin:0 auto}
+.vn *{box-sizing:border-box;min-width:0}
+.vn [hidden]{display:none!important}
+.vn-top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between}
+.vn-top>div:first-child{flex:1 1 340px}
+.vn-ctrl{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.vn-seg{display:flex;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.vn-seg button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:0;background:var(--color-panel);color:var(--color-fg);cursor:pointer}
+.vn-seg button[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);font-weight:600}
+.vn-seg button:focus-visible{outline:2px solid var(--color-fg);outline-offset:-4px}
+.vn-h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:34px;line-height:1.1;margin:0 0 8px}
+.vn-lead{font-size:17px;line-height:1.5;margin:0;max-width:60ch}
+.vn-lead b{font-weight:600}
+.vn-pick{display:grid;gap:4px;font-size:13px;color:var(--color-fg-muted)}
+.vn-pick select{font-size:16px;min-height:44px;max-width:100%}
+.vn-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.vn-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.vn-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
+.vn-tre{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.vn-h2{font-size:17px;font-weight:600;line-height:1.3;margin:0 0 2px}
+.vn-sub{font-size:14px;line-height:1.45;color:var(--color-fg-muted);margin:0 0 14px}
+.vn-k{font-size:14px;color:var(--color-fg-muted);margin:0 0 6px}
+.vn-num{font-family:var(--font-anthropic-serif);font-size:38px;line-height:1.05;font-variant-numeric:tabular-nums}
+.vn-name{font-size:19px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.vn-note{font-size:14px;line-height:1.4;color:var(--color-fg-muted);margin:8px 0 0}
+.vn-up{color:var(--color-ok);font-weight:600}.vn-down{color:var(--color-bad);font-weight:600}
+.vn-chart{position:relative;min-height:210px}
+.vn-chart svg{display:block;width:100%;overflow:visible}
+.vn-chart text{font-size:12px;fill:var(--cds-text-secondary);font-family:var(--font-anthropic-sans)}
+.vn-tip{position:absolute;top:0;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 10px;font-size:13px;line-height:1.4;white-space:nowrap}
+.vn-tip b{display:block;font-size:15px}
+.vn-list{display:grid;gap:12px;min-height:60px}
+.vn-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;font-size:15px;line-height:1.35}
+.vn-row span:nth-child(2){font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.vn-row small{font-weight:400;color:var(--color-fg-muted);font-size:13px;margin-left:6px}
+.vn-track{grid-column:1/-1;height:8px}
+.vn-track i{display:block;height:8px;border-radius:0 4px 4px 0;min-width:2px}
+.vn-btn{font:inherit;font-size:15px;min-height:44px;margin-top:14px;padding:0 16px;background:none;color:var(--color-fg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);cursor:pointer}
+.vn-btn:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.vn-help{font-size:15px;line-height:1.55}.vn-help summary{cursor:pointer;font-weight:600;min-height:32px}
+.vn-help p{max-width:70ch;margin:8px 0}
+</style>
+<main id="main" class="w st">
+  <form class="st-in" id="accesso">
+    <h1>Statistiche</h1>
+    <p>Questa pagina è privata. Scrivi la password per leggerla.</p>
+    <input type="text" name="username" autocomplete="username" value="statistiche" hidden>
+    <input type="password" id="password" name="password" autocomplete="current-password" aria-label="Password" required>
+    <button id="apri">Apri</button>
+    <p id="esito" role="status"></p>
+  </form>
+<div class="vn" id="report" hidden>
+  <header class="vn-top">
+    <div>
+      <h1 class="vn-h1" id="titolo" tabindex="-1">Visite di Nomarin</h1>
+      <p class="vn-lead" id="sintesi"><span data-draw="quando">—</span> le pagine del blog sono state aperte <b data-draw="num" data-source="riepilogo" data-field="visite" data-row="0">—</b> volte<span data-draw="confronto">—</span>.</p>
+    </div>
+    <div class="vn-ctrl">
+      <div class="vn-seg" id="vista" role="group" aria-label="Raggruppa le visite per">
+        <button type="button" data-vista="settimana" aria-pressed="true">Settimane</button><button type="button" data-vista="mese" aria-pressed="false">Mesi</button><button type="button" data-vista="anno" aria-pressed="false">Anni</button>
+      </div>
+      <label class="vn-pick">Periodo da guardare
+        <select class="dash-select" id="periodo" data-draw="periodo" data-source="periodi"></select>
+      </label>
+      <button type="button" class="vn-btn vn-esci" id="blocca">Blocca</button>
+    </div>
+  </header>
+
+  <section class="vn-cards">
+    <div class="vn-card" id="card-visite" data-embeddable>
+      <p class="vn-k">Visite</p>
+      <div class="vn-num" data-draw="num" data-source="riepilogo" data-field="visite" data-row="0">—</div>
+      <p class="vn-note" data-draw="variazione" data-source="riepilogo" data-field="differenza">—</p>
+    </div>
+    <div class="vn-card" id="card-media" data-embeddable>
+      <p class="vn-k">Media al giorno</p>
+      <div class="vn-num" data-draw="num" data-source="riepilogo" data-field="media" data-row="0">—</div>
+      <p class="vn-note">calcolata su <span data-draw="num" data-source="riepilogo" data-field="giorni" data-row="0">—</span> giorni, dati fino al <span data-draw="testo" data-source="riepilogo" data-field="fino" data-row="0">—</span></p>
+    </div>
+    <div class="vn-card" id="card-articolo" data-embeddable>
+      <p class="vn-k">Articolo più letto</p>
+      <div class="vn-name" data-draw="testo" data-source="riepilogo" data-field="articolo" data-row="0">—</div>
+      <p class="vn-note">visite: <span data-draw="num" data-source="riepilogo" data-field="articolo_visite" data-row="0">—</span></p>
+    </div>
+    <div class="vn-card" id="card-fonte" data-embeddable>
+      <p class="vn-k">Da dove arrivano di più</p>
+      <div class="vn-name" data-draw="testo" data-source="riepilogo" data-field="fonte" data-row="0">—</div>
+      <p class="vn-note"><span data-draw="num" data-source="riepilogo" data-field="fonte_quota" data-row="0">—</span>% degli arrivi da fuori</p>
+    </div>
+  </section>
+
+  <section class="vn-card" id="settimane-card" data-embeddable>
+    <h2 class="vn-h2" id="h-settimane">Visite nel tempo</h2>
+    <p class="vn-sub">Ogni barra è una settimana (da lunedì a domenica), un mese o un anno, secondo la scelta in alto. Tocca una barra per vederne i dettagli.</p>
+    <div class="vn-chart" data-draw="grafico-periodi" data-source="periodi" data-field="visite"></div>
+  </section>
+
+  <section class="vn-two">
+    <div class="vn-card" id="andamento-card" data-embeddable>
+      <h2 class="vn-h2" id="h-andamento">Quando sono arrivate</h2>
+      <p class="vn-sub">Giorno per giorno in una settimana o in un mese, mese per mese in un anno o in tutto il periodo.</p>
+      <div class="vn-chart" data-draw="grafico-andamento" data-source="andamento" data-field="visite"></div>
+    </div>
+    <div class="vn-card" id="fonti-card" data-embeddable>
+      <h2 class="vn-h2" id="h-fonti">Da dove arrivano i lettori</h2>
+      <p class="vn-sub">Solo chi arriva da fuori. Altre <span data-draw="num" data-source="riepilogo" data-field="interne" data-row="0">—</span> visite sono di chi passava da una pagina all’altra del blog.</p>
+      <div class="vn-list" data-draw="lista" data-source="fonti"></div>
+    </div>
+  </section>
+
+  <section class="vn-card" id="articoli-card" data-embeddable>
+    <h2 class="vn-h2" id="h-articoli">Gli articoli più letti</h2>
+    <p class="vn-sub">Senza la home, l’archivio e le altre pagine di servizio.</p>
+    <div class="vn-list" data-draw="articoli" data-source="articoli"></div>
+    <button type="button" class="vn-btn" id="tutti-articoli" aria-pressed="false"><span>Mostra tutti gli articoli</span><span hidden>Mostra solo i primi 10</span></button>
+  </section>
+
+  <section class="vn-two vn-tre">
+    <div class="vn-card" id="argomenti-card" data-embeddable>
+      <h2 class="vn-h2" id="h-argomenti">Gli argomenti che interessano</h2>
+      <p class="vn-sub">“Pagine del sito” sono home, archivio, ricerca e simili.</p>
+      <div class="vn-list" data-draw="lista" data-source="argomenti"></div>
+    </div>
+    <div class="vn-card" id="dispositivi-card" data-embeddable>
+      <h2 class="vn-h2" id="h-dispositivi">Con cosa leggono</h2>
+      <p class="vn-sub">Il dispositivo usato per aprire il blog.</p>
+      <div class="vn-list" data-draw="lista" data-source="dispositivi"></div>
+    </div>
+    <div class="vn-card" id="paesi-card" data-embeddable>
+      <h2 class="vn-h2" id="h-paesi">Da quali paesi</h2>
+      <p class="vn-sub">I primi sei, gli altri sono sommati.</p>
+      <div class="vn-list" data-draw="lista" data-source="paesi"></div>
+    </div>
+  </section>
+
+  <details class="vn-card vn-help" id="legenda">
+    <summary>Cosa significano questi numeri</summary>
+    <p><b>Visita.</b> Una pagina aperta da una persona. Se la stessa persona legge tre articoli, sono tre visite: il totale quindi non è il numero di lettori.</p>
+    <p><b>Diretto o sconosciuto.</b> Chi ha scritto l’indirizzo a mano o ha usato un segnalibro, e chi arriva da app che non dicono da dove viene il clic, come spesso succede con le chat.</p>
+    <p><b>Periodo in corso.</b> L’ultima settimana, l’ultimo mese e l’ultimo anno arrivano solo fino al giorno dell’export, quindi possono essere incompleti. Per un confronto più giusto guarda la media al giorno. Il 2026 parte dal 9 marzo, quando iniziano le statistiche.</p>
+  </details>
+</div>
+</main>
+<script src="/assets/js/statistiche.js" defer></script>{% endraw %}
